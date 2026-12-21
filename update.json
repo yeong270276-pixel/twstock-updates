@@ -1,1 +1,1 @@
-{"versionCode": 149, "versionName": "7.91", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "apkSize": 242174, "apkMd5": "bb95c762c58b25fc65036aac27a49912", "notes": "v7.91 K線訊號只放多/空小標籤不遮線，原因改在復盤事件時間軸呈現（含型態、失效價）。覆蓋安裝資料保留。"}
+{"versionCode": 150, "versionName": "7.92", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "apkSize": 242174, "apkMd5": "834c7e434a9bc52fdb6b9cb9a143d8eb", "notes": "v7.92 模擬單改表格呈現：總損益/筆數/頁次，明細/股票名稱/股數/現買均價/現賣均價/當沖損益/手續費/交易稅/損益率%，可左右滑動，點列看明細。覆蓋安裝資料保留。"}
