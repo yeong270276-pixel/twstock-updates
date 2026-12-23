@@ -40,7 +40,21 @@
    "touch_bar_count": 14,
    "watch_tags": [
     "壓力碰多次"
-   ]
+   ],
+   "audit_20261223": {
+    "flags": [],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     100.5,
+     106.0,
+     90.9,
+     92.9
+    ],
+    "day_volume_lots_yahoo": 13299,
+    "target_valid": true,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-18-3260-101000",
@@ -75,7 +89,21 @@
    "touch_level": 310.5,
    "touch_episodes": 4,
    "touch_bar_count": 25,
-   "watch_tags": []
+   "watch_tags": [],
+   "audit_20261223": {
+    "flags": [],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     315.0,
+     318.0,
+     301.0,
+     318.0
+    ],
+    "day_volume_lots_yahoo": 17907,
+    "target_valid": true,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-18-3702-101800",
@@ -112,7 +140,21 @@
    "touch_bar_count": 35,
    "watch_tags": [
     "壓力碰多次"
-   ]
+   ],
+   "audit_20261223": {
+    "flags": [],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     87.2,
+     87.9,
+     84.8,
+     85.2
+    ],
+    "day_volume_lots_yahoo": 39823,
+    "target_valid": true,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-18-8926-110100",
@@ -147,7 +189,21 @@
    "touch_level": 57.7,
    "touch_episodes": 4,
    "touch_bar_count": 34,
-   "watch_tags": []
+   "watch_tags": [],
+   "audit_20261223": {
+    "flags": [],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     55.9,
+     58.4,
+     54.7,
+     54.7
+    ],
+    "day_volume_lots_yahoo": 18182,
+    "target_valid": true,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-18-2548-115300",
@@ -182,7 +238,21 @@
    "touch_level": 109.0,
    "touch_episodes": 4,
    "touch_bar_count": 18,
-   "watch_tags": []
+   "watch_tags": [],
+   "audit_20261223": {
+    "flags": [],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     110.0,
+     111.0,
+     105.0,
+     106.5
+    ],
+    "day_volume_lots_yahoo": 13173,
+    "target_valid": true,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-2317-094735",
@@ -222,7 +292,23 @@
    "tax": 337,
    "pnl": 1035,
    "pnl_pct": 0.46,
-   "win": true
+   "win": true,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標244.5距進場9.6%=10.8x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     222.0,
+     228.0,
+     220.0,
+     228.0
+    ],
+    "day_volume_lots_yahoo": 32691,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-3260-094850",
@@ -262,7 +348,24 @@
    "tax": 474,
    "pnl": 1847,
    "pnl_pct": 0.59,
-   "win": true
+   "win": true,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標349.5距進場11.5%=8.0x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標",
+     "price_band_violation:進場313.5超出50-300掃描/影子池"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     306.5,
+     329.5,
+     306.0,
+     329.5
+    ],
+    "day_volume_lots_yahoo": 15391,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-2303-100505",
@@ -302,7 +405,23 @@
    "tax": 262,
    "pnl": -1362,
    "pnl_pct": -0.77,
-   "win": false
+   "win": false,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標94.6距進場7.6%=6.7x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     86.2,
+     88.6,
+     85.6,
+     88.6
+    ],
+    "day_volume_lots_yahoo": 85537,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-2327-101035",
@@ -342,7 +461,24 @@
    "tax": 533,
    "pnl": 1265,
    "pnl_pct": 0.36,
-   "win": true
+   "win": true,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標381.0距進場7.8%=9.2x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標",
+     "price_band_violation:進場353.5超出50-300掃描/影子池"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     350.5,
+     356.0,
+     346.0,
+     355.0
+    ],
+    "day_volume_lots_yahoo": 20218,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-1301-101250",
@@ -382,7 +518,23 @@
    "tax": 174,
    "pnl": 360,
    "pnl_pct": 0.31,
-   "win": true
+   "win": true,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標63.4距進場9.9%=14.2x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     57.7,
+     61.1,
+     56.6,
+     61.1
+    ],
+    "day_volume_lots_yahoo": 47189,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-2317-101250",
@@ -422,7 +574,23 @@
    "tax": 337,
    "pnl": -1465,
    "pnl_pct": -0.65,
-   "win": false
+   "win": false,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標244.5距進場8.4%=12.7x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     222.0,
+     228.0,
+     220.0,
+     228.0
+    ],
+    "day_volume_lots_yahoo": 32691,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-3149-101305",
@@ -462,7 +630,24 @@
    "tax": 196,
    "pnl": 730,
    "pnl_pct": 0.56,
-   "win": true
+   "win": true,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標70.1距進場7.8%=7.3x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標",
+     "volume_gate_violation:全日量5047張<10000張門檻"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     64.1,
+     65.5,
+     63.1,
+     63.1
+    ],
+    "day_volume_lots_yahoo": 5047,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-3715-102035",
@@ -502,7 +687,23 @@
    "tax": 238,
    "pnl": -1328,
    "pnl_pct": -0.83,
-   "win": false
+   "win": false,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標176.5距進場10.7%=17.0x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     165.0,
+     166.5,
+     154.5,
+     155.5
+    ],
+    "day_volume_lots_yahoo": 16152,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-6690-102835",
@@ -544,7 +745,26 @@
    "tax": 538,
    "pnl": -4243,
    "pnl_pct": -1.18,
-   "win": false
+   "win": false,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標300.0距進場16.4%=16.9x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標",
+     "price_band_violation:進場359.0超出50-300掃描/影子池",
+     "volume_gate_violation:全日量5121張<10000張門檻",
+     "price_suspect:進場359.0於10:28 Yahoo1分K低359.5未成交該價(10:27/10:31曾成交359.0),與MIS可能差1跳檔,未證實錯誤不改價,敏感度統計另列排除"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     354.0,
+     366.0,
+     347.0,
+     366.0
+    ],
+    "day_volume_lots_yahoo": 5121,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-4540-103305",
@@ -584,7 +804,23 @@
    "tax": 200,
    "pnl": 524,
    "pnl_pct": 0.39,
-   "win": true
+   "win": true,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標64.5距進場3.0%=3.3x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     65.1,
+     68.3,
+     63.5,
+     66.7
+    ],
+    "day_volume_lots_yahoo": 27262,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-8050-110827",
@@ -626,7 +862,21 @@
    "tax": 208,
    "pnl": -1288,
    "pnl_pct": -0.93,
-   "win": false
+   "win": false,
+   "audit_20261223": {
+    "flags": [],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     66.0,
+     71.3,
+     65.0,
+     69.6
+    ],
+    "day_volume_lots_yahoo": 21598,
+    "target_valid": true,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-2468-111057",
@@ -668,7 +918,23 @@
    "tax": 223,
    "pnl": 693,
    "pnl_pct": 0.47,
-   "win": true
+   "win": true,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標78.2距進場6.1%=6.4x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     73.6,
+     75.4,
+     71.7,
+     71.7
+    ],
+    "day_volume_lots_yahoo": 30164,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-1301-111257",
@@ -708,7 +974,21 @@
    "tax": 176,
    "pnl": 358,
    "pnl_pct": 0.31,
-   "win": true
+   "win": true,
+   "audit_20261223": {
+    "flags": [],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     57.7,
+     61.1,
+     56.6,
+     61.1
+    ],
+    "day_volume_lots_yahoo": 47189,
+    "target_valid": true,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-2317-111257",
@@ -748,7 +1028,23 @@
    "tax": 338,
    "pnl": -1466,
    "pnl_pct": -0.65,
-   "win": false
+   "win": false,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標244.5距進場8.2%=12.3x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     222.0,
+     228.0,
+     220.0,
+     228.0
+    ],
+    "day_volume_lots_yahoo": 32691,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-2355-111257",
@@ -788,7 +1084,23 @@
    "tax": 177,
    "pnl": -845,
    "pnl_pct": -0.71,
-   "win": false
+   "win": false,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標66.4距進場11.8%=17.5x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     61.1,
+     61.7,
+     58.3,
+     59.5
+    ],
+    "day_volume_lots_yahoo": 29249,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-6147-111257",
@@ -828,7 +1140,23 @@
    "tax": 209,
    "pnl": 712,
    "pnl_pct": 0.51,
-   "win": true
+   "win": true,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標147.0距進場6.1%=8.5x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     136.5,
+     143.0,
+     135.0,
+     139.0
+    ],
+    "day_volume_lots_yahoo": 16806,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-6416-111257",
@@ -868,7 +1196,24 @@
    "tax": 255,
    "pnl": -2852,
    "pnl_pct": -1.65,
-   "win": false
+   "win": false,
+   "audit_20261223": {
+    "flags": [
+     "volume_gate_violation:全日量9313張<10000張門檻",
+     "chase:距日低3.6%追價,進場172.5已漲8.2%(昨收159.5),目標175.0=當日高僅1.0x停損,停損金額2500元"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     170.0,
+     175.0,
+     166.5,
+     170.0
+    ],
+    "day_volume_lots_yahoo": 9313,
+    "target_valid": true,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-2465-111457",
@@ -910,7 +1255,23 @@
    "tax": 167,
    "pnl": 1270,
    "pnl_pct": 1.15,
-   "win": true
+   "win": true,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標123.5距進場12.3%=13.5x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     108.5,
+     113.5,
+     106.5,
+     109.0
+    ],
+    "day_volume_lots_yahoo": 11972,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-8050-111942",
@@ -950,7 +1311,21 @@
    "tax": 208,
    "pnl": 514,
    "pnl_pct": 0.37,
-   "win": true
+   "win": true,
+   "audit_20261223": {
+    "flags": [],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     66.0,
+     71.3,
+     65.0,
+     69.6
+    ],
+    "day_volume_lots_yahoo": 21598,
+    "target_valid": true,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-4540-113042",
@@ -992,7 +1367,23 @@
    "tax": 199,
    "pnl": 1526,
    "pnl_pct": 1.15,
-   "win": true
+   "win": true,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標64.5距進場2.9%=3.8x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     65.1,
+     68.3,
+     63.5,
+     66.7
+    ],
+    "day_volume_lots_yahoo": 27262,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-8234-113542",
@@ -1034,7 +1425,23 @@
    "tax": 239,
    "pnl": -1130,
    "pnl_pct": -0.71,
-   "win": false
+   "win": false,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標77.3距進場3.0%=3.4x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     78.4,
+     82.9,
+     76.7,
+     82.8
+    ],
+    "day_volume_lots_yahoo": 31096,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-4958-113857",
@@ -1074,7 +1481,23 @@
    "tax": 447,
    "pnl": -1617,
    "pnl_pct": -0.54,
-   "win": false
+   "win": false,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標323.0距進場8.0%=16.0x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     300.0,
+     304.5,
+     292.0,
+     295.0
+    ],
+    "day_volume_lots_yahoo": 20124,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-3149-115442",
@@ -1116,7 +1539,24 @@
    "tax": 193,
    "pnl": 534,
    "pnl_pct": 0.42,
-   "win": true
+   "win": true,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標57.5距進場10.6%=17.0x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標",
+     "volume_gate_violation:全日量5047張<10000張門檻"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     64.1,
+     65.5,
+     63.1,
+     63.1
+    ],
+    "day_volume_lots_yahoo": 5047,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-2355-115742",
@@ -1156,7 +1596,23 @@
    "tax": 178,
    "pnl": -846,
    "win": false,
-   "pnl_pct": -0.71
+   "pnl_pct": -0.71,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標66.4距進場11.6%=17.3x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     61.1,
+     61.7,
+     58.3,
+     59.5
+    ],
+    "day_volume_lots_yahoo": 29249,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-2327-115857",
@@ -1198,7 +1654,24 @@
    "tax": 530,
    "pnl": -2732,
    "pnl_pct": -0.77,
-   "win": false
+   "win": false,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標381.0距進場7.3%=10.4x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標",
+     "price_band_violation:進場355.0超出50-300掃描/影子池"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     350.5,
+     356.0,
+     346.0,
+     355.0
+    ],
+    "day_volume_lots_yahoo": 20218,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-3026-115857",
@@ -1244,7 +1717,26 @@
    "price_verified": true,
    "price_note": "價格查證：2026-12-21當日高359低336.5收343.5，進場344.5在當日區間內正確；截圖307為2026-12-23價格，非進場日",
    "day_high": 359,
-   "day_low": 336.5
+   "day_low": 336.5,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標383.5距進場11.3%=15.6x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標",
+     "price_band_violation:進場344.5超出50-300掃描/影子池",
+     "volume_gate_violation:全日量9195張<10000張門檻",
+     "price_verified:進場344.5為2026-12-21價(Yahoo當日336.5-359.0,11:58分K開/收344.5);約307為2026-12-23價(當日301.5-342.5),非價格錯誤;出場342.0為停損價,12:32分K342.5、342.0於12:30-31/12:36成交,時間差未證實錯誤"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     356.0,
+     359.0,
+     336.5,
+     343.5
+    ],
+    "day_volume_lots_yahoo": 9195,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-21-8234-122215",
@@ -1286,7 +1778,23 @@
    "tax": 239,
    "pnl": 671,
    "pnl_pct": 0.42,
-   "win": true
+   "win": true,
+   "audit_20261223": {
+    "flags": [
+     "target_invalid:目標77.3距進場3.0%=4.8x停損,疑機械漲跌停價非最近結構,原值保留不作有效目標"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     78.4,
+     82.9,
+     76.7,
+     82.8
+    ],
+    "day_volume_lots_yahoo": 31096,
+    "target_valid": false,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   },
   {
    "id": "2026-12-23-2317-121600",
@@ -1320,7 +1828,23 @@
    "day_low": 219,
    "volume_lots": 14425,
    "volume_ratio": 1.37,
-   "vwap_est": 221.79
+   "vwap_est": 221.79,
+   "audit_20261223": {
+    "flags": [
+     "target_conflict:目標218.0有利0.68%早於0.8%全回補價217.5,與cover_target_pct=0.008不一致,監控執行前須擇一;breakeven218.5扣費稅後仍約+546元非真保本(保守鎖利)"
+    ],
+    "price_in_day_range": true,
+    "day_ohlc_yahoo": [
+     224.5,
+     225.5,
+     219.0,
+     220.5
+    ],
+    "day_volume_lots_yahoo": 14377,
+    "target_valid": true,
+    "stats_include_formal": true,
+    "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
+   }
   }
  ],
  "updated_at": "2026-12-23 12:16:00",
@@ -1341,5 +1865,73 @@
  "tp_fee_tax_rule": "結構目標覆蓋費稅僅作進場閘門/參考(進場不變):結構目標以進場區間最不利界計扣費稅後淨損益<=0者閘門擋下,positions/sim-trades target_price上修至費稅保本價;正式出場以獲利0.5%先到為準,一般正式單不以結構目標先於0.5%出場(持倉/續抱單目標觸及只提醒)",
  "profit_exit_rule": "空單回補點/多單停利點對稱出場(使用者2026-12-20 08:59不設提早空點納入回補點、09:01多空同步,12/21起正式,取代獲利0.5%出場):進場不變;有利>=0.3%啟動保本停損(停損移費稅保本跳檔價,空反彈站回回補/多跌回停利,exit_reason=回補點保本停損/停利點保本停損),有利>=0.8%全回補/全停利(exit_reason=獲利0.8%回補/獲利0.8%停利);啟動前結構停損優先,翻轉先平倉/失效2%/尾盤維持;記錄cover_arm_pct=0.003/cover_target_pct=0.008/breakeven_price/breakeven_armed;009828與hold_for_reversal不自動平;回測11/20-12/18同池35筆勝率74.3%損益-6,929(原0.5%出場57.1%/-12,131)仍虧損小樣本不保證",
  "lots_rule_from": "2026-12-21",
- "price_validation_rule": "BE正式版：模擬單進場價須與當日K線高低/即時價一致，偏差>2%或超出當日高低不入帳，歷史錯誤標記更正不刪紀錄"
+ "price_validation_rule": "BE正式版：模擬單進場價須與當日K線高低/即時價一致，偏差>2%或超出當日高低不入帳，歷史錯誤標記更正不刪紀錄",
+ "audit_20261223_summary": {
+  "audited_at": "2026-12-23 12:35 CST",
+  "source": "Yahoo日K/1分K查證(重點3026/6690/6416/2317);MIS未回查歷史分鐘",
+  "price_errors_confirmed": 0,
+  "price_note": "33筆進出場價全在對應日期Yahoo高低區間內;3026 344.5正確(12/21),約307為12/23價;6690進場359.0分鐘時間疑差1跳檔未證實,不改價",
+  "target_invalid_count": 23,
+  "target_note": "目標>3x停損共標記失效(原值保留);BC規則2026-12-23起目標最近結構1-3x停損,歷史目標不可作有效目標統計",
+  "scheme_actual": "2026-12-18=v7.43回測;2026-12-21實際獲利0.5%出場(非已定0.3%保本+0.8%,分開明示不混算);2026-12-23起0.3%保本+0.8%",
+  "stats_backtest_20261218": {
+   "trades": 5,
+   "wins": 3,
+   "losses": 2,
+   "win_rate_pct": 60.0,
+   "pnl": 5126,
+   "long_trades": 0,
+   "long_pnl": 0,
+   "short_trades": 5,
+   "short_pnl": 5126
+  },
+  "stats_formal_from_20261221": {
+   "trades": 27,
+   "wins": 14,
+   "losses": 13,
+   "win_rate_pct": 51.9,
+   "pnl": -12343,
+   "long_trades": 19,
+   "long_pnl": -9451,
+   "short_trades": 8,
+   "short_pnl": -2892
+  },
+  "stats_all_closed_mixed_not_for_formal": {
+   "trades": 32,
+   "wins": 17,
+   "losses": 15,
+   "win_rate_pct": 53.1,
+   "pnl": -7217,
+   "long_trades": 19,
+   "long_pnl": -9451,
+   "short_trades": 13,
+   "short_pnl": 2234
+  },
+  "stats_sensitivity_excl_price_suspect_6690": {
+   "trades": 26,
+   "wins": 14,
+   "losses": 12,
+   "win_rate_pct": 53.8,
+   "pnl": -8100,
+   "long_trades": 19,
+   "long_pnl": -9451,
+   "short_trades": 7,
+   "short_pnl": 1351
+  },
+  "stats_sensitivity_no_audit_flags_only": {
+   "trades": 3,
+   "wins": 2,
+   "losses": 1,
+   "win_rate_pct": 66.7,
+   "pnl": -416,
+   "long_trades": 1,
+   "long_pnl": 358,
+   "short_trades": 2,
+   "short_pnl": -774
+  },
+  "fee_tax_note": "費稅賣出方稅0.15%/手續費0.0285%最低20元方向正確;逐筆四捨五入不一致誤差<1元/項,pnl內部加總一致,不重算改寫",
+  "shadow_note": "sim-shadow-versions.json daily=[]:12/21-12/23影子逐筆未入帳,影子勝率損益不可宣稱;baseline_2026-12-18僅彙總無逐筆不可核",
+  "duplicate_note": "12/21同檔同方向重複進場:2317多3筆/2327多2/1301多2/4540空2/8050空2/2355多2/8234空2(平倉後再進,非同時重複持倉)"
+ },
+ "scheme_actual_20261221": "獲利0.5%出場(帳本實際);已定0.3%保本+0.8%未落實於12/21,統計分開明示"
 }
