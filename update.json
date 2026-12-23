@@ -1,1 +1,1 @@
-{"versionCode": 160, "versionName": "8.02", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "notes": "v8.02 BD提醒時效正式版：強訊號頸線附近即時提醒，觸發逾10分鐘或離頸線>2%不推播追價只記錄漏標，多空對稱。"}
+{"versionCode": 161, "versionName": "8.03", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "notes": "v8.03 BE模擬單價格驗證：進場價須與當日高低/即時價一致偏差>2%不入帳，歷史標記更正。"}
