@@ -1,1 +1,1 @@
-{"versionCode": 162, "versionName": "8.04", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "notes": "v8.04 BG真實價位全面核對：模擬單逐筆當日高低驗證、遠目標/停損金額/重複進場稽核標記，明細顯示。"}
+{"versionCode": 163, "versionName": "8.05", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "notes": "v8.05 模擬頁正式/回測分開：正式累計28筆-11297、12/18回測5筆+5126分開顯示不混算，價位損益逐筆核對。"}
