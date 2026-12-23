@@ -1,1 +1,1 @@
-{"versionCode": 167, "versionName": "8.09", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "notes": "v8.09 BU一般多空也標示：強標▲多/▼空須過硬閘門才標可下單級，未過降一般偏多/偏空標示（半透明無三角），不稱可下單不進正式模擬單，失效不標，強標優先保留，多空對稱整體標的/頁面。"}
+{"versionCode": 168, "versionName": "8.10", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "notes": "v8.10 BV標籤錨點源頭修正：多/空/偏多/偏空/型態標籤一律錨觸發當根當下實際價位（收盤），刪除錨點夾均價舊規則，不錨均價/頸線/假突破極值/高低點；走勢圖/K線/全螢幕/復盤同一標準，多空對稱整體標的。"}
