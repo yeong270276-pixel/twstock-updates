@@ -54,7 +54,14 @@
     "target_valid": true,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 106.0,
+   "day_low": 90.9,
+   "day_open": 100.5,
+   "day_close": 92.9,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-18日高106.0日低90.9，進出場價在當日區間內",
+   "audit_flags": []
   },
   {
    "id": "2026-12-18-3260-101000",
@@ -103,7 +110,16 @@
     "target_valid": true,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 318.0,
+   "day_low": 301.0,
+   "day_open": 315.0,
+   "day_close": 318.0,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-18日高318.0日低301.0，進出場價在當日區間內",
+   "audit_flags": [
+    "停損金額3000元>1500"
+   ]
   },
   {
    "id": "2026-12-18-3702-101800",
@@ -154,7 +170,14 @@
     "target_valid": true,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 87.9,
+   "day_low": 84.8,
+   "day_open": 87.2,
+   "day_close": 85.2,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-18日高87.9日低84.8，進出場價在當日區間內",
+   "audit_flags": []
   },
   {
    "id": "2026-12-18-8926-110100",
@@ -203,7 +226,14 @@
     "target_valid": true,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 58.4,
+   "day_low": 54.7,
+   "day_open": 55.9,
+   "day_close": 54.7,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-18日高58.4日低54.7，進出場價在當日區間內",
+   "audit_flags": []
   },
   {
    "id": "2026-12-18-2548-115300",
@@ -252,7 +282,14 @@
     "target_valid": true,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 111.0,
+   "day_low": 105.0,
+   "day_open": 110.0,
+   "day_close": 106.5,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-18日高111.0日低105.0，進出場價在當日區間內",
+   "audit_flags": []
   },
   {
    "id": "2026-12-21-2317-094735",
@@ -308,7 +345,18 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 228.0,
+   "day_low": 220.0,
+   "day_open": 222.0,
+   "day_close": 228.0,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高228.0日低220.0，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠9.6%（正式出場以0.8%為準）",
+    "停損金額2000元>1500",
+    "同檔同方向同日重複進場"
+   ]
   },
   {
    "id": "2026-12-21-3260-094850",
@@ -365,7 +413,17 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 329.5,
+   "day_low": 306.0,
+   "day_open": 306.5,
+   "day_close": 329.5,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高329.5日低306.0，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠11.5%（正式出場以0.8%為準）",
+    "停損金額4500元>1500"
+   ]
   },
   {
    "id": "2026-12-21-2303-100505",
@@ -421,7 +479,17 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 88.6,
+   "day_low": 85.6,
+   "day_open": 86.2,
+   "day_close": 88.6,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高88.6日低85.6，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠7.6%（正式出場以0.8%為準）",
+    "停損金額2000元>1500"
+   ]
   },
   {
    "id": "2026-12-21-2327-101035",
@@ -478,7 +546,18 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 356.0,
+   "day_low": 346.0,
+   "day_open": 350.5,
+   "day_close": 355.0,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高356.0日低346.0，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠7.8%（正式出場以0.8%為準）",
+    "停損金額3000元>1500",
+    "同檔同方向同日重複進場"
+   ]
   },
   {
    "id": "2026-12-21-1301-101250",
@@ -534,7 +613,17 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 61.1,
+   "day_low": 56.6,
+   "day_open": 57.7,
+   "day_close": 61.1,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高61.1日低56.6，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠9.9%（正式出場以0.8%為準）",
+    "同檔同方向同日重複進場"
+   ]
   },
   {
    "id": "2026-12-21-2317-101250",
@@ -590,7 +679,17 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 228.0,
+   "day_low": 220.0,
+   "day_open": 222.0,
+   "day_close": 228.0,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高228.0日低220.0，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠8.4%（正式出場以0.8%為準）",
+    "同檔同方向同日重複進場"
+   ]
   },
   {
    "id": "2026-12-21-3149-101305",
@@ -647,7 +746,16 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 65.5,
+   "day_low": 63.1,
+   "day_open": 64.1,
+   "day_close": 63.1,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高65.5日低63.1，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠7.8%（正式出場以0.8%為準）"
+   ]
   },
   {
    "id": "2026-12-21-3715-102035",
@@ -703,7 +811,16 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 166.5,
+   "day_low": 154.5,
+   "day_open": 165.0,
+   "day_close": 155.5,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高166.5日低154.5，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠10.7%（正式出場以0.8%為準）"
+   ]
   },
   {
    "id": "2026-12-21-6690-102835",
@@ -764,7 +881,17 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 366.0,
+   "day_low": 347.0,
+   "day_open": 354.0,
+   "day_close": 366.0,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高366.0日低347.0，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠16.4%（正式出場以0.8%為準）",
+    "停損金額3500元>1500"
+   ]
   },
   {
    "id": "2026-12-21-4540-103305",
@@ -820,7 +947,17 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 68.3,
+   "day_low": 63.5,
+   "day_open": 65.1,
+   "day_close": 66.7,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高68.3日低63.5，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠3.0%（正式出場以0.8%為準）",
+    "同檔同方向同日重複進場"
+   ]
   },
   {
    "id": "2026-12-21-8050-110827",
@@ -876,7 +1013,16 @@
     "target_valid": true,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 71.3,
+   "day_low": 65.0,
+   "day_open": 66.0,
+   "day_close": 69.6,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高71.3日低65.0，進出場價在當日區間內",
+   "audit_flags": [
+    "同檔同方向同日重複進場"
+   ]
   },
   {
    "id": "2026-12-21-2468-111057",
@@ -934,7 +1080,16 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 75.4,
+   "day_low": 71.7,
+   "day_open": 73.6,
+   "day_close": 71.7,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高75.4日低71.7，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠6.1%（正式出場以0.8%為準）"
+   ]
   },
   {
    "id": "2026-12-21-1301-111257",
@@ -988,7 +1143,16 @@
     "target_valid": true,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 61.1,
+   "day_low": 56.6,
+   "day_open": 57.7,
+   "day_close": 61.1,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高61.1日低56.6，進出場價在當日區間內",
+   "audit_flags": [
+    "同檔同方向同日重複進場"
+   ]
   },
   {
    "id": "2026-12-21-2317-111257",
@@ -1044,7 +1208,17 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 228.0,
+   "day_low": 220.0,
+   "day_open": 222.0,
+   "day_close": 228.0,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高228.0日低220.0，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠8.2%（正式出場以0.8%為準）",
+    "同檔同方向同日重複進場"
+   ]
   },
   {
    "id": "2026-12-21-2355-111257",
@@ -1100,7 +1274,17 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 61.7,
+   "day_low": 58.3,
+   "day_open": 61.1,
+   "day_close": 59.5,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高61.7日低58.3，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠11.8%（正式出場以0.8%為準）",
+    "同檔同方向同日重複進場"
+   ]
   },
   {
    "id": "2026-12-21-6147-111257",
@@ -1156,7 +1340,16 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 143.0,
+   "day_low": 135.0,
+   "day_open": 136.5,
+   "day_close": 139.0,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高143.0日低135.0，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠6.1%（正式出場以0.8%為準）"
+   ]
   },
   {
    "id": "2026-12-21-6416-111257",
@@ -1213,7 +1406,16 @@
     "target_valid": true,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 175.0,
+   "day_low": 166.5,
+   "day_open": 170.0,
+   "day_close": 170.0,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高175.0日低166.5，進出場價在當日區間內",
+   "audit_flags": [
+    "停損金額2500元>1500"
+   ]
   },
   {
    "id": "2026-12-21-2465-111457",
@@ -1271,7 +1473,16 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 113.5,
+   "day_low": 106.5,
+   "day_open": 108.5,
+   "day_close": 109.0,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高113.5日低106.5，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠12.3%（正式出場以0.8%為準）"
+   ]
   },
   {
    "id": "2026-12-21-8050-111942",
@@ -1325,7 +1536,17 @@
     "target_valid": true,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 71.3,
+   "day_low": 65.0,
+   "day_open": 66.0,
+   "day_close": 69.6,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高71.3日低65.0，進出場價在當日區間內",
+   "audit_flags": [
+    "停損金額1600元>1500",
+    "同檔同方向同日重複進場"
+   ]
   },
   {
    "id": "2026-12-21-4540-113042",
@@ -1383,7 +1604,16 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 68.3,
+   "day_low": 63.5,
+   "day_open": 65.1,
+   "day_close": 66.7,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高68.3日低63.5，進出場價在當日區間內",
+   "audit_flags": [
+    "同檔同方向同日重複進場"
+   ]
   },
   {
    "id": "2026-12-21-8234-113542",
@@ -1441,7 +1671,17 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 82.9,
+   "day_low": 76.7,
+   "day_open": 78.4,
+   "day_close": 82.8,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高82.9日低76.7，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠3.0%（正式出場以0.8%為準）",
+    "同檔同方向同日重複進場"
+   ]
   },
   {
    "id": "2026-12-21-4958-113857",
@@ -1497,7 +1737,16 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 304.5,
+   "day_low": 292.0,
+   "day_open": 300.0,
+   "day_close": 295.0,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高304.5日低292.0，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠8.0%（正式出場以0.8%為準）"
+   ]
   },
   {
    "id": "2026-12-21-3149-115442",
@@ -1556,7 +1805,16 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 65.5,
+   "day_low": 63.1,
+   "day_open": 64.1,
+   "day_close": 63.1,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高65.5日低63.1，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠10.6%（正式出場以0.8%為準）"
+   ]
   },
   {
    "id": "2026-12-21-2355-115742",
@@ -1612,7 +1870,17 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 61.7,
+   "day_low": 58.3,
+   "day_open": 61.1,
+   "day_close": 59.5,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高61.7日低58.3，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠11.6%（正式出場以0.8%為準）",
+    "同檔同方向同日重複進場"
+   ]
   },
   {
    "id": "2026-12-21-2327-115857",
@@ -1671,7 +1939,18 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 356.0,
+   "day_low": 346.0,
+   "day_open": 350.5,
+   "day_close": 355.0,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高356.0日低346.0，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠7.3%（正式出場以0.8%為準）",
+    "停損金額2500元>1500",
+    "同檔同方向同日重複進場"
+   ]
   },
   {
    "id": "2026-12-21-3026-115857",
@@ -1715,8 +1994,8 @@
    "pnl_pct": -0.93,
    "win": false,
    "price_verified": true,
-   "price_note": "價格查證：2026-12-21當日高359低336.5收343.5，進場344.5在當日區間內正確；截圖307為2026-12-23價格，非進場日",
-   "day_high": 359,
+   "price_note": "價格查證：2026-12-21日高359.0日低336.5，進出場價在當日區間內",
+   "day_high": 359.0,
    "day_low": 336.5,
    "audit_20261223": {
     "flags": [
@@ -1736,7 +2015,13 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_open": 356.0,
+   "day_close": 343.5,
+   "audit_flags": [
+    "目標過遠11.3%（正式出場以0.8%為準）",
+    "停損金額2500元>1500"
+   ]
   },
   {
    "id": "2026-12-21-8234-122215",
@@ -1794,7 +2079,17 @@
     "target_valid": false,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_high": 82.9,
+   "day_low": 76.7,
+   "day_open": 78.4,
+   "day_close": 82.8,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-21日高82.9日低76.7，進出場價在當日區間內",
+   "audit_flags": [
+    "目標過遠3.0%（正式出場以0.8%為準）",
+    "同檔同方向同日重複進場"
+   ]
   },
   {
    "id": "2026-12-23-2317-121600",
@@ -1825,7 +2120,7 @@
    "tail_exit": "13:30",
    "neckline": 220,
    "day_high": 225.5,
-   "day_low": 219,
+   "day_low": 219.0,
    "volume_lots": 14425,
    "volume_ratio": 1.37,
    "vwap_est": 221.79,
@@ -1844,10 +2139,15 @@
     "target_valid": true,
     "stats_include_formal": true,
     "note": "原紀錄不刪不改價;目標失效/門檻違規僅標記,正式統計照原帳本,敏感度統計見audit_20261223_summary"
-   }
+   },
+   "day_open": 224.5,
+   "day_close": 220.5,
+   "price_verified": true,
+   "price_note": "價格查證：2026-12-23日高225.5日低219.0，進出場價在當日區間內",
+   "audit_flags": []
   }
  ],
- "updated_at": "2026-12-23 12:16:00",
+ "updated_at": "2026-12-23 12:35",
  "lots_per_trade": "張數規則(使用者2026-12-19 13:26,2026-12-21起正式版與影子版):進場價>=100元每筆1張、進場價<100元每筆2張;損益/手續費2折最低20元(進出各收,依總金額)/當沖稅0.15%依張數計算;逐筆記錄lots",
  "scheme": "回補停利點對稱版(2026-12-20決定,12/21起):進場不變+有利0.3%啟動保本停損+0.8%回補/停利+結構停損/翻轉/失效/尾盤;張數規則同前",
  "scheme_from": "2026-12-21",
@@ -1933,5 +2233,14 @@
   "shadow_note": "sim-shadow-versions.json daily=[]:12/21-12/23影子逐筆未入帳,影子勝率損益不可宣稱;baseline_2026-12-18僅彙總無逐筆不可核",
   "duplicate_note": "12/21同檔同方向重複進場:2317多3筆/2327多2/1301多2/4540空2/8050空2/2355多2/8234空2(平倉後再進,非同時重複持倉)"
  },
- "scheme_actual_20261221": "獲利0.5%出場(帳本實際);已定0.3%保本+0.8%未落實於12/21,統計分開明示"
+ "scheme_actual_20261221": "獲利0.5%出場(帳本實際);已定0.3%保本+0.8%未落實於12/21,統計分開明示",
+ "price_audit_20261223": {
+  "checked_at": "2026-12-23 12:35",
+  "source": "Yahoo日K OHLC逐筆核對",
+  "trades": 33,
+  "price_out_of_day_range": 0,
+  "target_far_gt3pct": 22,
+  "stop_amount_gt1500": 10,
+  "duplicate_same_day_direction": 15
+ }
 }
