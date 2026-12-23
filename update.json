@@ -1,1 +1,1 @@
-{"versionCode": 159, "versionName": "8.01", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "notes": "v8.01 BC規則整體修正錯誤統一正式進場位置閘門：離頸線>2%不追、量縮高檔不追多/低檔不追空、未創日高/未破日低不稱強、停損金額上限，卡片/訊號/復盤共用，多空對稱，舊獲利0.5%出場作廢。"}
+{"versionCode": 160, "versionName": "8.02", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "notes": "v8.02 BD提醒時效正式版：強訊號頸線附近即時提醒，觸發逾10分鐘或離頸線>2%不推播追價只記錄漏標，多空對稱。"}
