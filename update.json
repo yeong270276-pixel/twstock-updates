@@ -1,1 +1,1 @@
-{"versionCode": 166, "versionName": "8.08", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "notes": "v8.08 BT低點追空/高點追多正式版：分時走勢圖與K線強標籤改與卡片/訊號頁共用正式進場位置閘門，趨勢延續移除橫盤例外，距日極值>3%貼日低/日高須真反抽/回測或近頸線確認，多空對稱整體標的。"}
+{"versionCode": 167, "versionName": "8.09", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "notes": "v8.09 BU一般多空也標示：強標▲多/▼空須過硬閘門才標可下單級，未過降一般偏多/偏空標示（半透明無三角），不稱可下單不進正式模擬單，失效不標，強標優先保留，多空對稱整體標的/頁面。"}
