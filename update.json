@@ -1,1 +1,1 @@
-{"versionCode": 163, "versionName": "8.05", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "notes": "v8.05 模擬頁正式/回測分開：正式累計28筆-11297、12/18回測5筆+5126分開顯示不混算，價位損益逐筆核對。"}
+{"versionCode": 164, "versionName": "8.06", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "apkSize": 266750, "apkMd5": "6db8ecc8641de2c258d11760cad93d43", "notes": "v8.06 剔除不符合進場條件模擬單：量能未達/逾300池外/停損金額>1500/追價>3%/重複進場共剔除20筆保留稽核，正式合格8筆勝率62.5%損益-415。"}
