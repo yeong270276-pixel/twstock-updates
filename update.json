@@ -1,1 +1,1 @@
-{"versionCode":173,"versionName":"8.15","apkUrl":"https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk","notes":"CD一般多空納入提醒：一般偏多/偏空非可下單，強多/強空硬閘門全過才可下單"}
+{"versionCode": 174, "versionName": "8.16", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "apkSize": 270846, "apkMd5": "6d2a33276670c780a1a1fbefe3ade7fd", "notes": "v8.16 模擬頁規則彙整：相同條列合併去重改數字條列23項（張數/費稅/出場只列一次），實質規則不刪減，含v8.15 CD一般多空提醒。兩支手機各自查更新覆蓋安裝。未真機驗證。"}
