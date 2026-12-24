@@ -1,0 +1,1434 @@
+{
+ "created": "2026-12-18",
+ "decision": "使用者2026-12-19:正式出場改獲利0.5%出場(進場v7.38強烈+閘門+雙心法不變),取代嚴謹出場為正式;嚴謹出場改影子對照,後續測試有更好再修訂;2026-12-19 13:09使用者只加入較穩健影子版(獲利0.3-0.8%+停損1.5%+反向翻轉)下周對照,正式獲利0.5%不變;2026-12-19 13:26使用者:百元以上1張/百元以下2張,正式+影子12/21起;2026-12-19 13:47使用者:影子版改停損1.8%,二版下周開始測試(正式獲利0.5%結構停損+影子0.3-0.8%停損1.8%反向翻轉),張數規則相同,一個月報告2027/1/19含二版比較",
+ "formal_version": "BC正式版(2026-12-23):進場位置/量能/頸線距離硬閘門+出場有利0.3%保本+0.8%全停利/全回補;12/21帳本0.5%口徑分開明示",
+ "formal_ledger": "sim-trades.json",
+ "shadow_from": "2026-12-21",
+ "lots_per_trade": "張數規則(使用者2026-12-19 13:26,2026-12-21起正式版與影子版):進場價>=100元每筆1張、進場價<100元每筆2張;損益/手續費2折最低20元(進出各收,依總金額)/當沖稅0.15%依張數計算;逐筆記錄lots",
+ "fee_rate": 0.000285,
+ "fee_min": 20,
+ "tax_rate_daytrade": 0.0015,
+ "universe": "同池比較:當日50-300元、累計量>=10,000張(上市+上櫃四碼個股,排除ETF) + 當日9:10名單/掃描發現標的;進場價須50-300元。收盤後以當日真實1分K同池重播5版,避免盤中影子單干擾正式提醒/帳本",
+ "versions": {
+  "獲利0.5%出場": {
+   "label": "正式版:進場v7.38強烈+閘門+雙心法不變+有利>=0.5%先出場+停損/失效/翻轉先平倉/尾盤;量增出場/保本停損正式停用",
+   "switches": {
+    "flip_first": true,
+    "conflict_wait": false,
+    "cooldown60": false,
+    "vol_exit": false,
+    "touch_bonus": false,
+    "breakeven_enabled": false,
+    "breakeven_arm_pct": 0.01,
+    "profit_exit_pct": 0.005,
+    "tp_cover_fee_tax_gate_only": true
+   },
+   "formal": false,
+   "note": "已作廢正式口徑,僅12/21舊帳本對照;現行正式X段0.3保本+0.8全出場"
+  },
+  "v7.38": {
+   "label": "多型態",
+   "switches": {
+    "flip_first": false,
+    "conflict_wait": false,
+    "cooldown60": false,
+    "vol_exit": false,
+    "touch_bonus": false
+   }
+  },
+  "v7.39": {
+   "label": "+翻轉先平倉/多空衝突觀望/進場均價同側重查",
+   "switches": {
+    "flip_first": true,
+    "conflict_wait": true,
+    "cooldown60": false,
+    "vol_exit": false,
+    "touch_bonus": false
+   }
+  },
+  "v7.40": {
+   "label": "+同檔同方向60分鐘冷卻",
+   "switches": {
+    "flip_first": true,
+    "conflict_wait": true,
+    "cooldown60": true,
+    "vol_exit": false,
+    "touch_bonus": false
+   }
+  },
+  "v7.42": {
+   "label": "+KD高檔轉弱觀察標籤(不改進場)",
+   "switches": {
+    "flip_first": true,
+    "conflict_wait": true,
+    "cooldown60": true,
+    "vol_exit": false,
+    "touch_bonus": false
+   },
+   "note": "預期與v7.40進出場相同,僅標籤統計"
+  },
+  "v7.43": {
+   "label": "+壓力/支撐碰多次標籤+量增不跌回補/量增不漲賣出",
+   "switches": {
+    "flip_first": true,
+    "conflict_wait": true,
+    "cooldown60": true,
+    "vol_exit": true,
+    "touch_bonus": true
+   }
+  },
+  "嚴謹出場": {
+   "label": "影子對照:進場v7.38強烈+閘門+雙心法不變+翻轉先平倉+量增不跌回補/量增不漲賣出+有利>=1%保本停損+停利覆蓋費稅",
+   "switches": {
+    "flip_first": true,
+    "conflict_wait": false,
+    "cooldown60": false,
+    "vol_exit": true,
+    "touch_bonus": false,
+    "breakeven_arm_pct": 0.01,
+    "tp_cover_fee_tax": true
+   },
+   "note": "2026-12-19改影子對照(正式改獲利0.5%出場);使用者實際持倉009828不自動平倉;回測11/20-12/18勝率38.5%仍虧損,不保證勝率",
+   "shadow": true
+  },
+  "穩健影子0.3-0.8/停損1.8": {
+   "label": "影子對照(較穩健,2026-12-19 13:47改停損1.8%):進場v7.38強烈+閘門+雙心法不變+獲利0.3-0.8%區間(有利達0.3%啟動續抱,反向強烈翻轉出場保利,否則有利0.8%出場)+停損1.8%取代結構停損+失效/尾盤",
+   "switches": {
+    "flip_first": true,
+    "conflict_wait": false,
+    "cooldown60": false,
+    "vol_exit": false,
+    "touch_bonus": false,
+    "breakeven_enabled": false,
+    "profit_zone_arm_pct": 0.003,
+    "profit_exit_pct": 0.008,
+    "stop_loss_pct": 0.018,
+    "reverse_flip_exit_after_arm": true
+   },
+   "shadow": true,
+   "note": "使用者2026-12-19 13:47影子版改停損1.8%,二版2026-12-21起測試,正式獲利0.5%結構停損不變;回測11/20-12/18同池39筆固定停損1.8%勝率76.9%損益+1,288(原1.5%版74.4%/-2,804),只多1筆勝小樣本過擬合風險,不保證勝率;不影響正式帳本/提醒/使用者持倉009828;停損1.8%/出場價取跳檔,扣手續費2折最低20+當沖稅0.15%判定勝敗,exit_reason標穩健影子出場/反向翻轉/停損1.8%;張數進場價>=100元1張/<100元2張"
+  },
+  "step_lock_sym": {
+   "label": "影子:對稱階梯鎖利(較佳組合)",
+   "switches": {
+    "flip_first": true,
+    "conflict_wait": false,
+    "cooldown60": false,
+    "vol_exit": false,
+    "touch_bonus": false,
+    "breakeven_arm_pct": 0.003,
+    "structure_stop": true,
+    "reverse_strong_flip_exit": true,
+    "invalid_pct": 0.02,
+    "long_exit": "階梯鎖利0.8鎖0.4/1.5鎖0.8/2.5鎖1.5",
+    "short_exit": "階梯鎖利0.8鎖0.4/1.5鎖0.8/2.5鎖1.5"
+   },
+   "shadow": true,
+   "backtest_20261120_20261218_same_pool_37": {
+    "trades": 37,
+    "wins": 28,
+    "win_rate": 75.7,
+    "pnl": 4328,
+    "long_trades": 24,
+    "long_win_rate": 70.8,
+    "long_pnl": -8903,
+    "short_trades": 13,
+    "short_win_rate": 84.6,
+    "short_pnl": 13231,
+    "first_half_pnl": 10366,
+    "second_half_pnl": -6038
+   },
+   "note": "2026-12-20多空四組合測試;正式維持0.3保本+0.8全出場;12/21起影子續測,多空皆不惡化且總損益改善才呈現決定;張數>=100元1張/<100元2張,扣費稅"
+  },
+  "step_long_hold_short": {
+   "label": "影子:多階梯鎖利+空續抱至多頭強訊號",
+   "switches": {
+    "flip_first": true,
+    "conflict_wait": false,
+    "cooldown60": false,
+    "vol_exit": false,
+    "touch_bonus": false,
+    "breakeven_arm_pct": 0.003,
+    "structure_stop": true,
+    "reverse_strong_flip_exit": true,
+    "invalid_pct": 0.02,
+    "long_exit": "階梯鎖利",
+    "short_exit": "續抱至多頭強訊號/保本/停損/失效/尾盤"
+   },
+   "shadow": true,
+   "backtest_20261120_20261218_same_pool_37": {
+    "trades": 37,
+    "wins": 28,
+    "win_rate": 75.7,
+    "pnl": 3928,
+    "long_trades": 24,
+    "long_win_rate": 70.8,
+    "long_pnl": -8903,
+    "short_trades": 13,
+    "short_win_rate": 84.6,
+    "short_pnl": 12831,
+    "first_half_pnl": 10166,
+    "second_half_pnl": -6238
+   },
+   "note": "2026-12-20多空四組合測試;正式維持0.3保本+0.8全出場;12/21起影子續測,多空皆不惡化且總損益改善才呈現決定;張數>=100元1張/<100元2張,扣費稅"
+  },
+  "step_short_hold_long": {
+   "label": "影子:空階梯鎖利+多續抱至空頭強訊號",
+   "switches": {
+    "flip_first": true,
+    "conflict_wait": false,
+    "cooldown60": false,
+    "vol_exit": false,
+    "touch_bonus": false,
+    "breakeven_arm_pct": 0.003,
+    "structure_stop": true,
+    "reverse_strong_flip_exit": true,
+    "invalid_pct": 0.02,
+    "long_exit": "續抱至空頭強訊號/保本/停損/失效/尾盤",
+    "short_exit": "階梯鎖利"
+   },
+   "shadow": true,
+   "backtest_20261120_20261218_same_pool_37": {
+    "trades": 37,
+    "wins": 28,
+    "win_rate": 75.7,
+    "pnl": 3329,
+    "long_trades": 24,
+    "long_win_rate": 70.8,
+    "long_pnl": -9902,
+    "short_trades": 13,
+    "short_win_rate": 84.6,
+    "short_pnl": 13231,
+    "first_half_pnl": 10166,
+    "second_half_pnl": -6837
+   },
+   "note": "2026-12-20多空四組合測試;正式維持0.3保本+0.8全出場;12/21起影子續測,多空皆不惡化且總損益改善才呈現決定;張數>=100元1張/<100元2張,扣費稅"
+  },
+  "hold_flip_sym": {
+   "label": "影子:對稱續抱至反向強訊號",
+   "switches": {
+    "flip_first": true,
+    "conflict_wait": false,
+    "cooldown60": false,
+    "vol_exit": false,
+    "touch_bonus": false,
+    "breakeven_arm_pct": 0.003,
+    "structure_stop": true,
+    "reverse_strong_flip_exit": true,
+    "invalid_pct": 0.02,
+    "long_exit": "續抱至空頭強訊號/保本/停損/失效/尾盤",
+    "short_exit": "續抱至多頭強訊號/保本/停損/失效/尾盤"
+   },
+   "shadow": true,
+   "backtest_20261120_20261218_same_pool_37": {
+    "trades": 37,
+    "wins": 28,
+    "win_rate": 75.7,
+    "pnl": 2929,
+    "long_trades": 24,
+    "long_win_rate": 70.8,
+    "long_pnl": -9902,
+    "short_trades": 13,
+    "short_win_rate": 84.6,
+    "short_pnl": 12831,
+    "first_half_pnl": 9966,
+    "second_half_pnl": -7037
+   },
+   "note": "2026-12-20多空四組合測試;正式維持0.3保本+0.8全出場;12/21起影子續測,多空皆不惡化且總損益改善才呈現決定;張數>=100元1張/<100元2張,扣費稅"
+  },
+  "pullback_atr_vol": {
+   "label": "影子:最高價回檔1ATR+逆向量比>=0.8停利(量縮續抱)",
+   "switches": {
+    "breakeven_arm_pct": 0.003,
+    "activate_fav_pct": 0.008,
+    "pullback": "多單自最高價回檔>=1.0ATR(1分K近15根均幅)且回檔K收黑賣壓、3根均量/前20根中位量>=0.8才停利,量縮續抱;空單自最低價反彈>=1.0ATR且反彈K收紅買盤、量比>=0.8才回補,量縮續抱空",
+    "structure_stop": true,
+    "reverse_strong_flip_exit": true,
+    "invalid_pct": 0.02
+   },
+   "shadow": true,
+   "backtest_20261120_20261218_same_pool_37": {
+    "trades": 37,
+    "win_rate": 75.7,
+    "pnl": 4728,
+    "long_pnl": -8903,
+    "short_pnl": 13631,
+    "first_half_pnl": 10567,
+    "second_half_pnl": -5839,
+    "avg_giveback_pct": 0.33,
+    "max_giveback_pct": 1.09
+   },
+   "note": "2026-12-20回檔深度+量能網格最佳;多單較正式-200、後半-201惡化,改善靠空單,不套正式;12/21起影子續測多空皆不惡化才呈現決定"
+  },
+  "daily_best_20261221_lossfix": {
+   "label": "2026-12-21損單修訂影子:距日高低<=3%追價鎖+同檔同方向60分冷卻+突破/跌破後回測守住確認才進場;出場同正式(待正式0.3保本+0.8全出場落實後同口徑)",
+   "created": "2026-12-21",
+   "reason": "截至11:52正式已平21筆11勝10敗-7,276;損單7筆訊號失效快速反轉、3筆停損;6416/8234/3715距日高低3.2-4.0%追價;2317同檔多單重複進場2敗;8050/8234貼均價假跌破",
+   "switches": {
+    "chase_lock_pct": 3.0,
+    "cooldown60_same_code_direction": true,
+    "retest_hold_confirm": true,
+    "formal_unchanged": true
+   },
+   "note": "單日小樣本過擬合風險,僅影子續測,多空分列,累計多日多空不惡化才呈現決定;另正式出場口徑不一致(帳本仍獲利0.5%,決議為0.3保本+0.8全出場)須收盤前統一,不可混算"
+  },
+  "daily_best_20261221_lossfix2": {
+   "label": "2026-12-21正式虧損修訂影子v2:假突破/假跌破回測確認+未過日高不做多/未破日低不做空+量能門檻+同檔冷卻+高價停損金額上限;出場同已定正式0.3保本+0.8全出場(帳本0.5%口徑另列不混算)",
+   "created": "2026-12-21",
+   "reason": "正式已平27筆14勝13敗勝率51.9%損益-12,343;多19筆9勝-9,451、空8筆5勝-2,892;平均獲利860、平均虧損-1,876(2.18倍);訊號失效9筆-12,751、停損4筆-11,631;突破前高18筆8勝-9,809;BullV2單獨9筆2勝-9,703;6690/3026/6416/2327四筆合計-13,035;2317多3筆、2355多2筆重複進場;6416距日低3.6%、3715距日低3.2%、8234距日高4.0%追價;2327未過日高356仍稱強多;3149/6690量能未達門檻仍進場",
+   "switches": {
+    "retest_hold_confirm": "突破/跌破後回測頸線/均價守住且量縮不破/不站回,下一根再順向才進場;增量連續碰壓力沒過=空方觀察,帶量突破後量縮不跌=多方確認,反之對稱;假突破/假跌破不進場",
+    "day_high_low_required": "突破型做多須創當日新高,跌破型做空須創當日新低;僅過前波高/破前波低只標待確認不下單",
+    "volume_gate": "預估全日量<10,000張不納入;10:00後實際累計<7,000張不新進場",
+    "chase_lock_pct": 3.0,
+    "cooldown60_same_code_direction": true,
+    "max_one_loss_per_code_day": "同檔同方向當日虧損出場後不再進場(取代單純60分冷卻作更嚴格影子對照)",
+    "bullv2_requires_orig_confirm": "BullV2/BearV2單獨成立不進場,須原閘門同步達可執行或回測確認後才進場",
+    "risk_cap": "單筆預估停損金額(含費稅)上限1,500元;高價股停損距離>0.7%不進場,避免6690/3026/6416單筆虧損逾2,800",
+    "exit": "有利0.3%保本+0.8%全停利/全回補;結構停損/失效/反向強烈翻轉/尾盤",
+    "formal_unchanged": true
+   },
+   "note": "單日小樣本過擬合風險,僅影子續測,多空分列;累計多日多空皆不惡化且總損益改善才呈現使用者決定,不直接改正式"
+  },
+  "pattern_longred_neckline_compression": {
+   "label": "影子同進場型態(2026-12-21使用者定,正式+影子都納入):長紅出量不漲連破頸線量增強空/長黑出量不跌連破頸線量增強多;底部沒破墊高上方壓縮出量突破多/頭部壓低下方壓縮出量跌破空",
+   "switches": {
+    "long_red_no_follow_neckline_break_vol_up_short": true,
+    "long_black_no_follow_neckline_break_vol_up_long": true,
+    "higher_lows_upper_compression_vol_breakout_long": true,
+    "lower_highs_lower_compression_vol_breakdown_short": true,
+    "formal_and_shadow_same_entry": true
+   },
+   "shadow": true,
+   "note": "依monitor-instructions AL段;正式版同步納入給強訊號/正式模擬單,影子同進場以影子出場比較;仍須AH量能/AI未過日高未破日低/AJ通道/AK回測三步驟/進場閘門;收盤分型態統計多空,累計多日評估不以單例宣稱有效"
+  },
+  "missed_signal_fix_20261223_v1": {
+   "created": "2026-12-23 10:51",
+   "type": "shadow_autonomous",
+   "pattern": "V轉反轉多/倒V反轉空",
+   "rule": "連續破底後急拉站回頸線階梯+均價量比>=0.8創短高=影子強多候選；連續破高後急殺跌破頸線+均價量增破短低=影子強空候選；多空對稱，正式版不改，累計>=10營業日>=20筆報告評估",
+   "example": "4958臻鼎258 V至265.5均價268.71下方未站回，僅候選未確認"
+  },
+  "chase2": {
+   "label": "影子:追高/追空閘門距日高低<=2%",
+   "shadow": true,
+   "from": "2026-12-23",
+   "note": "BA稽核補登記,只套生效後新進場,舊影子凍結,正式不改,多空對稱"
+  },
+  "orb_vwap": {
+   "label": "影子:ORB/VWAP同向確認過濾,不獨立進場",
+   "shadow": true,
+   "from": "2026-12-23",
+   "note": "BA稽核補登記,只套生效後新進場,舊影子凍結,正式不改,多空對稱"
+  },
+  "missed_entry_fix_20261223_v1": {
+   "label": "影子:6690漏進場點,近頸線進場不低點追空/高點追多",
+   "shadow": true,
+   "from": "2026-12-23",
+   "note": "BA稽核補登記,只套生效後新進場,舊影子凍結,正式不改,多空對稱"
+  },
+  "rule_audit_fix_20261223_v1": {
+   "label": "影子:BA進場位置/目標合理/停損金額/AX硬閘門",
+   "shadow": true,
+   "from": "2026-12-23",
+   "note": "BA稽核補登記,只套生效後新進場,舊影子凍結,正式不改,多空對稱",
+   "rules": "距頸線<=1.5%進場,跌離/漲離>2%不追等反抽/回測;目標最近結構1-3倍停損;停損金額<=1500且高價停損<=0.7%;同檔同向虧損當日不再進;AX MA排列/KD/乖離硬閘門;缺頸線/日高低/量能欄位不下影子單"
+  },
+  "rule_audit_fix_20261223_v2_formal_bc": {
+   "label": "BC正式+影子統一進場位置閘門:距頸線<=1.5%進場、離頸線>2%不追、量縮高低檔不追、目標1-3倍停損、停損金額<=1500/高價<=0.7%、必填頸線量能日高低欄位;6690/6416反例",
+   "formal": true,
+   "shadow_sync": true,
+   "from": "2026-12-23 12:20"
+  },
+  "stoploss_fix_20261223_v1": {
+   "label": "影子:停損逐筆檢討修訂(BF硬閘門+回測限價0.3%+0.3保本0.5全出場)",
+   "shadow": true,
+   "formal_unchanged": true,
+   "from": "2026-12-23 14:05",
+   "reason": "正式28筆13敗-24382(多10敗-17721/空3敗-6661);停損觸及4筆、訊號失效9筆;價格>300三筆-10183、停損金額>1500五筆-14397、量能未達二筆-7095、距日極值>3%三筆-5310、MFE<0.3%立即失效八筆-15884",
+   "rules": "多空對稱,只套生效後新進場:BF全部硬閘門(50-300、key_price距<=1.5%、停損0.5-1.5%且金額<=1500含費稅、高價停損<=0.7%、AH量能、AI日高低、距日極值>3%非趨勢日不進、同檔同向虧損當日不再進、BullV2/BearV2單獨不進);訊號後10分鐘內等回測/反抽至較訊號價好0.3%限價且守key_price/均價量增確認才進,未到不追;出場有利0.3%保本+0.5%全停利/全回補,結構停損/失效/翻轉/尾盤先到",
+   "backtest_same_pool_28": "Yahoo1分K重播(同進場池,非新選股):正式0.3保本+0.8為28筆75.0%-11504(多73.7%-7057/空77.8%-4447);0.3保本+0.5為28筆75.0%-8505(多73.7%-4858/空77.8%-3647);BF價格+停損金額+量能+距極值<=3%過濾後13筆84.6%+186(多9筆77.8%-1022/空4筆100%+1208);回測限價好0.3%等待20分19筆100%+2972(多13/空6)但未模擬等待失效與未成交機會成本,選擇偏差嚴重僅探索",
+   "overfit": "僅12/21+12/23兩日28筆、參數由同池挑選,過擬合高;累計>=10營業日且>=20筆、多空皆不惡化才呈現使用者決定轉正式"
+  },
+  "qualified_loss_fix_20261223_v1": {
+   "label": "影子:正式合格虧損檢討(2026-12-23 14:14) 突破/跌破後2根1分K守key_price+均價或回測守住/反抽不過再破小高小低確認才進,10分鐘內距key_price<=1.5%,量比>=0.8,BullV2/BearV2單獨不進須原閘門共振;失效價觸及下一tick立即出場不等待確認,記錄滑價/MFE/MAE/未成交;出場維持正式有利0.3%保本+0.8%全出場以隔離進出時機變因",
+   "shadow": true,
+   "created": "2026-12-23",
+   "symmetric": true,
+   "formal_unchanged": true,
+   "evidence": "正式合格8筆5勝3敗-415;虧損8050廣積空-1288/2355敬鵬多-845/4958臻鼎-KY多-1617皆訊號失效出場且出場價越過失效價0.1-0.5元,2筆BullV2;同池8筆無乾淨分離門檻,追價/分數過濾會誤殺獲利筆",
+   "overfit_warning": "僅8筆合格/3筆虧損,過擬合風險極高;只套生效後新進場,累計>=10營業日且>=20筆多空皆不惡化才呈現使用者決定轉正式",
+   "switches": {
+    "confirm_1m_closes": 2,
+    "retest_hold_or_rebound_fail": true,
+    "max_dist_key_price_pct": 1.5,
+    "signal_valid_minutes": 10,
+    "volume_ratio_min": 0.8,
+    "bull_bear_v2_alone_block": true,
+    "invalid_touch_immediate_exit": true,
+    "breakeven_arm_pct": 0.003,
+    "profit_exit_pct": 0.008
+   },
+   "taiwan50_test_20261223": "2026-11-24至12-22 Yahoo1分K完整50檔1050檔日;頸線型態近似重播(前20根第4高低為key_price,50-300元,量能預估>=10000且10:00後累計>=7000,創日高/破日低,均價同側,量比>=0.8,距key<=1.5%,停損0.7/0.75%金額<=1500,0.3保本+0.8全出場扣費稅;未含通道/AR/AT/AU/AX/BullV2完整判定):正式244筆37勝207敗15.2%-123799(多101筆8.9%-60860/空143筆19.6%-62939);影子2根確認201筆25勝176敗12.4%-91545(多79筆7.6%-43797/空122筆15.6%-47748)。影子少43筆少虧32254但勝率更低,兩版皆大虧,近似模型與保本費稅計敗影響大,不能宣稱修訂有效或轉正式;過擬合與模型偏差高。"
+  },
+  "web_principle_fix_20261223_v1": {
+   "label": "影子:網路原則收盤確認量比1.5均價斜率第一次回測",
+   "shadow": true,
+   "note": "BL 2026-12-23;正式不改"
+  },
+  "web_principle_fix_20261223_v2": {
+   "label": "影子:網路原則全面對照修正v2(通道/壓縮/長紅長黑/KD/均線/量能/停損停利/假突破二段式)",
+   "shadow": true,
+   "effective_from": "2026-12-23",
+   "rules": [
+    "通道:碰上/下緣不直接反向;須拒絕K收回通道內+破小頸線/小高低確認才反向;突破須1分K收盤出通道+量比>=1.5+回測量縮守住再量增",
+    "壓縮:擠壓只預測幅度不預測方向;須帶寬相對低位+價格在區間上/下半部+MA20斜率同向,收盤出壓縮區量比>=1.5才進,影線刺穿不算",
+    "長紅長黑:實體須相對ATR放大且影線短;高檔長紅/低檔長黑竭盡不追,等下一根跟隨或回測守長K一半;跌破長紅一半警戒、破起點失效,長黑對稱",
+    "KD:極端值先判鈍化/趨勢,不單獨排除或進場;KD>=85須死叉/背離+破MA5才降級,KD<=15須金叉/背離+站MA5才評估反彈,KD不含量須量價確認",
+    "均線:MA5>MA10>MA20外須MA20斜率同向且均線發散非糾結;乖離同時看MA5與MA20,糾結區黃金/死亡交叉不進場等放量出糾結",
+    "量能:日量門檻外量比須同時間段校正;突破量比>=1.5、回測量縮、再攻量增;爆量長影線收回為竭盡/假突破不追;量縮突破不進",
+    "停損停利:停損須結構外加ATR緩衝且不小於正常噪聲,目標>=1.5倍停損扣費稅後仍正期望才進;有利後階梯/ATR移動鎖利影子對照,固定0.8%不作唯一出場",
+    "假突破二段式:第一次刺穿收回區間+下一根確認破小低/過小高才反向,二次量縮沒過前高/沒破前低只待確認;停損影線極值外加緩衝,目標區間中線/另一緣"
+   ],
+   "note": "僅影子續測正式不改;多空對稱;累計>=10營業日且>=20筆多空皆不惡化才呈現使用者決定;網路原則為一般技術分析非保證勝率"
+  },
+  "web_principle_fix_20261223_v3": {
+   "created": "2026-12-23",
+   "status": "shadow_only",
+   "formal_changed": false,
+   "rules": [
+    "上升軌道跌破:至少2低點連線下緣斜率>0,1分K收盤跌破下緣且量比>=1.5或反抽下緣不過量增再破小低,均價下方斜率轉弱,才影子強空;影線刺穿收回=假跌破不進,停損軌道下緣外ATR緩衝",
+    "下降軌道突破:至少2高點連線上緣斜率<0,收盤站上上緣量比>=1.5或回測上緣守住量縮再量增過小高,均價上方斜率轉強,才影子強多;收回軌道內失效",
+    "KD高檔量價背離:價格HH但KD峰值LH且K>=80後死叉,上漲量<=前波0.75倍,跌破頸線/MA5/均價才影子強空,背離單獨不進場;低檔對稱價格LL KD谷值HL量縮賣壓衰竭站上頸線才強多",
+    "仍須BF硬閘門量能10000/7000距key_price<=1.5%距停損0.5-1.5%目標>=1.5倍停損,累計10日20筆多空不惡化才呈現決定"
+   ]
+  },
+  "web_principle_fix_20261223_v4": {
+   "created": "2026-12-23",
+   "status": "shadow_only",
+   "formal_changed": false,
+   "label": "影子:黃金切割率0.382/0.5/0.618高檔回檔低檔反彈",
+   "rules": [
+    "計算:上漲L→H幅度A=H-L回檔價H-A*0.382/0.5/0.618;下跌H→L反彈價L+A*0.382/0.5/0.618;跳檔價,比例線為區間停損留結構/ATR緩衝",
+    "高檔回檔:守0.382量縮止跌再量增過小高/站回均價才影子順勢多;守0.5中性須強確認;收盤跌破0.618轉弱不接刀,反抽0.618/0.5不過量增破小低才影子強空",
+    "低檔反彈:不過0.382弱勢反抽不過量增破小低才影子強空;站上0.5轉強觀察;突破0.618回測0.5守住量增再過小高才影子順勢多,不在0.618直接追多/反手空",
+    "切割單獨不進場須頸線/軌道/均價斜率/KD量價共振並全過BJ/BF硬閘門;記錄L/H/A/比例/切割價/確認,累計10日20筆多空不惡化才呈現決定"
+   ]
+  },
+  "web_principle_fix_20261223_v5": {
+   "label": "影子:法人多空判定補漏(外資投信自營連買賣/期貨未平倉/選擇權PC比與最大OI/借券賣出融券/主力分點家數差/大單僅參考)",
+   "shadow": true,
+   "effective": "2026-12-23",
+   "rules": "盤後資料只用T-1作隔日偏向嚴禁未來函數;外資投信同向連買賣>=3日且5日累計佔量>=10%才確認,土洋對作中性,ETF換股機械買賣排除,自營只看自行買賣;期貨OI看水位+5日變化,現貨期貨反向視避險套利打折;選擇權PC比不單獨判向,最大OI作撐壓參考;借券看賣出餘額變化速度,高位續漲防軋空;主力分點搭家數差,隔日沖不追;大單估算僅參考不計分;法人分只作過濾逆勢降級,仍須BJ/BF硬閘門量價確認",
+   "note": "僅影子正式不改;累計>=10營業日且>=20筆多空皆不惡化才呈現使用者決定"
+  },
+  "web_principle_fix_20261223_v6": {
+   "label": "影子:其餘常見原則全面盤點補漏(MACD/RSI背離/布林帶/頭肩M-W三角旗形楔形/跳空缺口/均線扣抵/相對強弱RS/K棒組合/五檔僅參考;波浪主觀不納入)",
+   "shadow": true,
+   "effective": "2026-12-23",
+   "rules": "單一指標型態不單獨進場須BJ/BF硬閘門頸線均價量價確認;MACD/RSI背離須破頸線MA5均價才強訊號;布林壓縮收盤出軌量比>=1.5回測中軌守住,沿軌不反手;經典型態頸線/邊界收盤突破量增回測守住,量測目標僅參考;跳空缺口守緣延續回補轉弱,突破缺口不追等回測;扣抵只作偏向;RS領漲做多優先逆勢降級;K棒組合須位階+次根確認;五檔掛單可撤只作流動性參考不判向;波浪不納入判定",
+   "note": "僅影子正式不改;累計>=10營業日且>=20筆多空皆不惡化才呈現使用者決定"
+  },
+  "neutral_confirm_20261223_v1": {
+   "label": "影子:中性確認可進場(不限強多強空),硬閘門BJ/BF不變,出場0.3保本+0.8全出場,反向中性確認失效出場,多空對稱",
+   "shadow": true,
+   "signal_levels": [
+    "strong",
+    "neutral"
+   ],
+   "neutral_requires_confirmations": 2,
+   "hard_gates_unchanged": true,
+   "formal_unchanged": true,
+   "note": "2026-12-23 14:51使用者定;只套生效後新進場;累計>=10營業日且>=20筆多空不惡化才呈現決定"
+  },
+  "fractal_123_maxvol_20261224_v1": {
+   "label": "影子:頂底分型1-2-3最大量K頸線,收盤越頸線確認,硬閘門BZ/BF/BJ不變,出場0.3保本+0.8全出場,多空對稱",
+   "shadow": true,
+   "formal_unchanged": true,
+   "hard_gates_unchanged": true,
+   "pattern": "top:2 highest,3 no new high,key=max-volume K low,close below; bottom symmetric",
+   "note": "2026-12-24 07:54使用者選納入影子版;只套生效後新進場;累計>=10營業日且>=20筆多空不惡化才呈現決定"
+  },
+  "afternoon_dive_nextday_20261224_v1": {
+   "label": "影子:午後跳水次日低吸/午後急拉次日高拋,次日站回/跌破均價頸線確認,硬閘門BZ/BF/BJ不變,出場0.3保本+0.8全出場,多空對稱",
+   "shadow": true,
+   "formal_unchanged": true,
+   "hard_gates_unchanged": true,
+   "pattern": "prev day AM drift + PM volume dive close near low -> next day hold prev low, reclaim VWAP/neckline, break minor high; surge symmetric",
+   "note": "2026-12-24 08:01使用者選先納入影子;只套生效後新進場;累計>=10營業日且>=20筆多空不惡化才呈現決定"
+  }
+ },
+ "baseline_2026-12-18_fullmarket73": {
+  "v7.38": {
+   "trades": 46,
+   "wins": 14,
+   "losses": 32,
+   "win_rate": 30.4,
+   "pnl": 4788
+  },
+  "v7.39": {
+   "trades": 46,
+   "wins": 12,
+   "losses": 34,
+   "win_rate": 26.1,
+   "pnl": -14529
+  },
+  "v7.40": {
+   "trades": 42,
+   "wins": 10,
+   "losses": 32,
+   "win_rate": 23.8,
+   "pnl": -21666
+  },
+  "v7.42": {
+   "trades": 42,
+   "wins": 10,
+   "losses": 32,
+   "win_rate": 23.8,
+   "pnl": -21666
+  },
+  "v7.43": {
+   "trades": 42,
+   "wins": 11,
+   "losses": 31,
+   "win_rate": 26.2,
+   "pnl": -12362
+  }
+ },
+ "daily": [
+  {
+   "date": "2026-12-23",
+   "source": "BH影子帳本強制入帳補寫(13:50輪，正式單同池逐筆)",
+   "formal_trade_count": 1,
+   "trades": [
+    {
+     "formal_id": "2026-12-23-2317-121600",
+     "code": "2317",
+     "name": "鴻海",
+     "direction": "空",
+     "lots": 1,
+     "entry_time": "12:16:00",
+     "entry_price": 219.5,
+     "key_price": 220,
+     "dist_key_price_pct": 0.23,
+     "stop_price": 221,
+     "target_price": 218,
+     "invalid_price": 220.5,
+     "day_high": 225.5,
+     "day_low_recorded": 218.0,
+     "day_close": 220.5,
+     "volume_lots": 14425,
+     "volume_ratio": 1.37,
+     "vwap_est": 221.79,
+     "formal_recorded_exit": {
+      "exit_time": "13:18:57",
+      "exit_price": 218.0,
+      "exit_reason": "獲利0.5%出場",
+      "pnl": 1046,
+      "audit_note": "獲利0.5%出場已作廢；正式有利0.3%保本218.5+0.8%全回補217.5重播應為保本出場約+546元(出場時間無1分K存檔無法查證)，正式帳本原紀錄不刪不改價、口徑不一致明示"
+     },
+     "shadow_versions": {
+      "獲利0.5%出場": {
+       "entered": true,
+       "exit_price": 218.0,
+       "exit_time": "13:18:57",
+       "exit_reason": "獲利0.5%出場(已作廢口徑對照)",
+       "entry_fee": 63,
+       "exit_fee": 62,
+       "tax": 329,
+       "pnl": 1046,
+       "win": true,
+       "missing_reason": null
+      },
+      "v7.38": {
+       "entered": true,
+       "exit_price": 218.0,
+       "exit_time": null,
+       "exit_reason": "結構目標218觸及",
+       "entry_fee": 63,
+       "exit_fee": 62,
+       "tax": 329,
+       "pnl": 1046,
+       "win": true,
+       "missing_reason": "無完整1分K路徑存檔，出場時間與反向翻轉時點無法查證；以正式帳本記錄價218.0/收盤220.5與各版出場價重播，時間標null不冒充精確時點"
+      },
+      "v7.39": {
+       "entered": true,
+       "exit_price": 218.0,
+       "exit_time": null,
+       "exit_reason": "結構目標218觸及",
+       "entry_fee": 63,
+       "exit_fee": 62,
+       "tax": 329,
+       "pnl": 1046,
+       "win": true,
+       "missing_reason": "無完整1分K路徑存檔，出場時間與反向翻轉時點無法查證；以正式帳本記錄價218.0/收盤220.5與各版出場價重播，時間標null不冒充精確時點"
+      },
+      "v7.40": {
+       "entered": true,
+       "exit_price": 218.0,
+       "exit_time": null,
+       "exit_reason": "結構目標218觸及",
+       "entry_fee": 63,
+       "exit_fee": 62,
+       "tax": 329,
+       "pnl": 1046,
+       "win": true,
+       "missing_reason": "無完整1分K路徑存檔，出場時間與反向翻轉時點無法查證；以正式帳本記錄價218.0/收盤220.5與各版出場價重播，時間標null不冒充精確時點"
+      },
+      "v7.42": {
+       "entered": true,
+       "exit_price": 218.0,
+       "exit_time": null,
+       "exit_reason": "結構目標218觸及(KD僅標籤)",
+       "entry_fee": 63,
+       "exit_fee": 62,
+       "tax": 329,
+       "pnl": 1046,
+       "win": true,
+       "missing_reason": "無完整1分K路徑存檔，出場時間與反向翻轉時點無法查證；以正式帳本記錄價218.0/收盤220.5與各版出場價重播，時間標null不冒充精確時點"
+      },
+      "v7.43": {
+       "entered": true,
+       "exit_price": 218.0,
+       "exit_time": null,
+       "exit_reason": "結構目標218觸及(量增出場須有利>=1.5%未達)",
+       "entry_fee": 63,
+       "exit_fee": 62,
+       "tax": 329,
+       "pnl": 1046,
+       "win": true,
+       "missing_reason": "無完整1分K路徑存檔，出場時間與反向翻轉時點無法查證；以正式帳本記錄價218.0/收盤220.5與各版出場價重播，時間標null不冒充精確時點"
+      },
+      "嚴謹出場": {
+       "entered": true,
+       "exit_price": 218.0,
+       "exit_time": null,
+       "exit_reason": "結構目標218觸及(保本啟動1%/量增1.5%皆未達)",
+       "entry_fee": 63,
+       "exit_fee": 62,
+       "tax": 329,
+       "pnl": 1046,
+       "win": true,
+       "missing_reason": "無完整1分K路徑存檔，出場時間與反向翻轉時點無法查證；以正式帳本記錄價218.0/收盤220.5與各版出場價重播，時間標null不冒充精確時點"
+      },
+      "穩健影子0.3-0.8/停損1.8": {
+       "entered": true,
+       "exit_price": 220.5,
+       "exit_time": null,
+       "exit_reason": "失效220.5/尾盤收盤220.5(有利0.68%未達0.8%全回補、停損1.8%價223.5未觸)",
+       "entry_fee": 63,
+       "exit_fee": 63,
+       "tax": 329,
+       "pnl": -1455,
+       "win": false,
+       "missing_reason": "無完整1分K路徑存檔，出場時間與反向翻轉時點無法查證；以正式帳本記錄價218.0/收盤220.5與各版出場價重播，時間標null不冒充精確時點"
+      },
+      "step_lock_sym": {
+       "entered": true,
+       "exit_price": 218.5,
+       "exit_time": null,
+       "exit_reason": "有利0.3%保本啟動後站回保本218.5(階梯0.8%鎖利未啟動)",
+       "entry_fee": 63,
+       "exit_fee": 62,
+       "tax": 329,
+       "pnl": 546,
+       "win": true,
+       "missing_reason": "無完整1分K路徑存檔，出場時間與反向翻轉時點無法查證；以正式帳本記錄價218.0/收盤220.5與各版出場價重播，時間標null不冒充精確時點"
+      },
+      "step_long_hold_short": {
+       "entered": true,
+       "exit_price": 218.5,
+       "exit_time": null,
+       "exit_reason": "空續抱版有利0.3%保本218.5站回出場",
+       "entry_fee": 63,
+       "exit_fee": 62,
+       "tax": 329,
+       "pnl": 546,
+       "win": true,
+       "missing_reason": "無完整1分K路徑存檔，出場時間與反向翻轉時點無法查證；以正式帳本記錄價218.0/收盤220.5與各版出場價重播，時間標null不冒充精確時點"
+      },
+      "step_short_hold_long": {
+       "entered": true,
+       "exit_price": 218.5,
+       "exit_time": null,
+       "exit_reason": "空階梯版有利0.3%保本218.5站回出場(0.8%鎖利未啟動)",
+       "entry_fee": 63,
+       "exit_fee": 62,
+       "tax": 329,
+       "pnl": 546,
+       "win": true,
+       "missing_reason": "無完整1分K路徑存檔，出場時間與反向翻轉時點無法查證；以正式帳本記錄價218.0/收盤220.5與各版出場價重播，時間標null不冒充精確時點"
+      },
+      "hold_flip_sym": {
+       "entered": true,
+       "exit_price": 218.5,
+       "exit_time": null,
+       "exit_reason": "有利0.3%保本218.5站回出場",
+       "entry_fee": 63,
+       "exit_fee": 62,
+       "tax": 329,
+       "pnl": 546,
+       "win": true,
+       "missing_reason": "無完整1分K路徑存檔，出場時間與反向翻轉時點無法查證；以正式帳本記錄價218.0/收盤220.5與各版出場價重播，時間標null不冒充精確時點"
+      },
+      "pullback_atr_vol": {
+       "entered": true,
+       "exit_price": 218.5,
+       "exit_time": null,
+       "exit_reason": "有利0.3%保本218.5站回出場(ATR啟動0.8%未達)",
+       "entry_fee": 63,
+       "exit_fee": 62,
+       "tax": 329,
+       "pnl": 546,
+       "win": true,
+       "missing_reason": "無完整1分K路徑存檔，出場時間與反向翻轉時點無法查證；以正式帳本記錄價218.0/收盤220.5與各版出場價重播，時間標null不冒充精確時點；ATR/量比路徑缺失"
+      },
+      "daily_best_20261221_lossfix": {
+       "entered": false,
+       "exit_price": null,
+       "exit_time": null,
+       "exit_reason": "未判定進場",
+       "pnl": 0,
+       "win": null,
+       "missing_reason": "回測守住確認路徑缺1分K存檔，無法判定是否進場"
+      },
+      "daily_best_20261221_lossfix2": {
+       "entered": false,
+       "exit_price": null,
+       "exit_time": null,
+       "exit_reason": "不進場:停損金額含費稅逾1,500元上限",
+       "pnl": 0,
+       "win": null,
+       "missing_reason": "停損價差1,500元加費稅後逾上限；回測確認路徑亦缺存檔"
+      },
+      "pattern_longred_neckline_compression": {
+       "entered": false,
+       "exit_price": null,
+       "exit_time": null,
+       "exit_reason": "不適用:本筆型態為反彈不過高破頸線，非AL壓縮型態",
+       "pnl": 0,
+       "win": null,
+       "missing_reason": null
+      },
+      "missed_signal_fix_20261223_v1": {
+       "entered": false,
+       "exit_price": null,
+       "exit_time": null,
+       "exit_reason": "不適用:非V轉/倒V候選",
+       "pnl": 0,
+       "win": null,
+       "missing_reason": null
+      },
+      "chase2": {
+       "entered": false,
+       "exit_price": null,
+       "exit_time": null,
+       "exit_reason": "不進場:距日高約2.7%逾2%追價閘門",
+       "pnl": 0,
+       "win": null,
+       "missing_reason": null
+      },
+      "orb_vwap": {
+       "entered": false,
+       "exit_price": null,
+       "exit_time": null,
+       "exit_reason": "未判定進場",
+       "pnl": 0,
+       "win": null,
+       "missing_reason": "ORB/VWAP確認資料未存檔，無法判定"
+      },
+      "missed_entry_fix_20261223_v1": {
+       "entered": true,
+       "exit_price": 218.5,
+       "exit_time": null,
+       "exit_reason": "近頸線進場通過；有利0.3%保本218.5站回出場",
+       "entry_fee": 63,
+       "exit_fee": 62,
+       "tax": 329,
+       "pnl": 546,
+       "win": true,
+       "missing_reason": "無完整1分K路徑存檔，出場時間與反向翻轉時點無法查證；以正式帳本記錄價218.0/收盤220.5與各版出場價重播，時間標null不冒充精確時點"
+      },
+      "rule_audit_fix_20261223_v1": {
+       "entered": false,
+       "exit_price": null,
+       "exit_time": null,
+       "exit_reason": "不進場:AX所需MA5/MA10/MA20/KD/乖離未存檔，缺資料不選",
+       "pnl": 0,
+       "win": null,
+       "missing_reason": "MA/KD/乖離缺失"
+      },
+      "rule_audit_fix_20261223_v2_formal_bc": {
+       "entered": true,
+       "exit_price": 218.5,
+       "exit_time": null,
+       "exit_reason": "BC閘門通過(距key_price0.23%/距停損0.68%/目標1倍停損)；有利0.3%保本218.5站回出場",
+       "entry_fee": 63,
+       "exit_fee": 62,
+       "tax": 329,
+       "pnl": 546,
+       "win": true,
+       "missing_reason": "無完整1分K路徑存檔，出場時間與反向翻轉時點無法查證；以正式帳本記錄價218.0/收盤220.5與各版出場價重播，時間標null不冒充精確時點"
+      }
+     }
+    }
+   ],
+   "summary_note": "影子逐筆1筆與正式今日1筆對得上；多版出場時間因無1分K路徑存檔標missing_reason，不宣稱精確時點；累計影子比較僅自本日daily起算，12/21-12/22影子daily未入帳缺口仍在，不得宣稱完整累計比較"
+  },
+  {
+   "date": "2026-12-24",
+   "source": "BH影子帳本強制入帳(09:30/09:35/10:10輪,hook不合格單逐筆標記排除)",
+   "formal_trade_count": 0,
+   "excluded_trade_count": 4,
+   "trades": [
+    {
+     "formal_id": "2026-12-24-3702-093116",
+     "code": "3702",
+     "name": "大聯大",
+     "direction": "多",
+     "lots": 2,
+     "entry_time": "09:31:16",
+     "entry_price": 90.1,
+     "key_price": null,
+     "dist_key_price_pct": null,
+     "stop_price": 89.2,
+     "target_price": 96.2,
+     "bz_invalid": true,
+     "stats_excluded": true,
+     "missing_reason": "BZ逐條核對未通過:觸發報價09:29:56-57未到09:30新進場時段/缺key_price與距key_price%/vwap/vol_ratio必填欄/舊獲利0.5%出場口徑作廢/目標遠超3倍停損;3702累計4473預估全日量未查證且現價90.1低於日高90.4非當下突破日高;2891現價56.0高於日低55.9非當下跌破日低且同輪不追價建議矛盾;不提醒、不計正式/影子統計,保留稽核",
+     "shadow_versions": {
+      "獲利0.5%出場": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.38": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.39": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.40": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.42": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.43": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "嚴謹出場": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "穩健影子0.3-0.8/停損1.8": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "step_lock_sym": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "step_long_hold_short": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "step_short_hold_long": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "hold_flip_sym": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "pullback_atr_vol": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "daily_best_20261221_lossfix": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "daily_best_20261221_lossfix2": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "pattern_longred_neckline_compression": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "missed_signal_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "chase2": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "orb_vwap": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "missed_entry_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "rule_audit_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "rule_audit_fix_20261223_v2_formal_bc": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "stoploss_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "qualified_loss_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v2": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v3": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v4": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v5": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v6": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "neutral_confirm_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "fractal_123_maxvol_20261224_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "afternoon_dive_nextday_20261224_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      }
+     }
+    },
+    {
+     "formal_id": "2026-12-24-2891-093116",
+     "code": "2891",
+     "name": "中信金",
+     "direction": "空",
+     "lots": 2,
+     "entry_time": "09:31:16",
+     "entry_price": 56.0,
+     "key_price": null,
+     "dist_key_price_pct": null,
+     "stop_price": 56.7,
+     "target_price": 49.7,
+     "bz_invalid": true,
+     "stats_excluded": true,
+     "missing_reason": "BZ逐條核對未通過:觸發報價09:29:56-57未到09:30新進場時段/缺key_price與距key_price%/vwap/vol_ratio必填欄/舊獲利0.5%出場口徑作廢/目標遠超3倍停損;3702累計4473預估全日量未查證且現價90.1低於日高90.4非當下突破日高;2891現價56.0高於日低55.9非當下跌破日低且同輪不追價建議矛盾;不提醒、不計正式/影子統計,保留稽核",
+     "shadow_versions": {
+      "獲利0.5%出場": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.38": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.39": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.40": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.42": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.43": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "嚴謹出場": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "穩健影子0.3-0.8/停損1.8": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "step_lock_sym": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "step_long_hold_short": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "step_short_hold_long": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "hold_flip_sym": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "pullback_atr_vol": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "daily_best_20261221_lossfix": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "daily_best_20261221_lossfix2": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "pattern_longred_neckline_compression": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "missed_signal_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "chase2": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "orb_vwap": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "missed_entry_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "rule_audit_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "rule_audit_fix_20261223_v2_formal_bc": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "stoploss_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "qualified_loss_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v2": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v3": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v4": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v5": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v6": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "neutral_confirm_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "fractal_123_maxvol_20261224_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "afternoon_dive_nextday_20261224_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      }
+     }
+    },
+    {
+     "formal_id": "2026-12-24-1802-093816",
+     "code": "1802",
+     "name": "台玻",
+     "direction": "空",
+     "lots": 2,
+     "entry_time": "09:38:16",
+     "entry_price": 49.8,
+     "key_price": null,
+     "dist_key_price_pct": null,
+     "stop_price": 50.4,
+     "target_price": 45.0,
+     "bz_invalid": true,
+     "stats_excluded": true,
+     "missing_reason": "BZ逐條核對未通過:1802台玻09:38空49.8低於50元池下限,現價高於日低49.2非當下跌破日低(AI未破日低不稱強空),距日高51.5約3.3%追空鎖且無反抽不過再破小低確認,缺key_price/距key_price%/vol_ratio/趨勢頸線必填欄,目標45.0為遠目標約8倍停損距離違反最近結構<=3倍,舊獲利0.5%出場口徑作廢(正式有利0.3%保本+0.8%全回補);不提醒、不計正式/影子統計,保留稽核",
+     "shadow_versions": {
+      "獲利0.5%出場": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.38": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.39": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.40": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.42": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.43": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "嚴謹出場": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "穩健影子0.3-0.8/停損1.8": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "step_lock_sym": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "step_long_hold_short": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "step_short_hold_long": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "hold_flip_sym": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "pullback_atr_vol": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "daily_best_20261221_lossfix": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "daily_best_20261221_lossfix2": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "pattern_longred_neckline_compression": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "missed_signal_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "chase2": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "orb_vwap": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "missed_entry_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "rule_audit_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "rule_audit_fix_20261223_v2_formal_bc": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "stoploss_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "qualified_loss_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v2": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v3": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v4": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v5": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v6": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "neutral_confirm_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "fractal_123_maxvol_20261224_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "afternoon_dive_nextday_20261224_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      }
+     }
+    },
+    {
+     "formal_id": "2026-12-24-2359-101214",
+     "code": "2359",
+     "name": "所羅門",
+     "direction": "空",
+     "lots": 1,
+     "entry_time": "10:12:14",
+     "entry_price": 112.0,
+     "key_price": null,
+     "dist_key_price_pct": null,
+     "stop_price": 113.5,
+     "target_price": 110.0,
+     "bz_invalid": true,
+     "stats_excluded": true,
+     "missing_reason": "BZ逐條核對未通過:2359所羅門10:12空112.0累計約3892張<7000(AH 10:00後硬閘門),現價高於日低109.5未破日低不稱強空可空(AI),停損113.5距進場約1.34%>0.7%(進場>=100元),BearV2單獨不進場,缺key_price/距key_price%/vol_ratio/趨勢頸線必填欄,舊獲利0.5%出場口徑作廢(正式有利0.3%保本+0.8%全回補);不提醒、不計正式/影子統計,保留稽核",
+     "shadow_versions": {
+      "獲利0.5%出場": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.38": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.39": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.40": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.42": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "v7.43": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "嚴謹出場": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "穩健影子0.3-0.8/停損1.8": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "step_lock_sym": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "step_long_hold_short": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "step_short_hold_long": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "hold_flip_sym": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "pullback_atr_vol": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "daily_best_20261221_lossfix": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "daily_best_20261221_lossfix2": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "pattern_longred_neckline_compression": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "missed_signal_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "chase2": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "orb_vwap": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "missed_entry_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "rule_audit_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "rule_audit_fix_20261223_v2_formal_bc": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "stoploss_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "qualified_loss_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v2": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v3": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v4": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v5": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "web_principle_fix_20261223_v6": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "neutral_confirm_20261223_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "fractal_123_maxvol_20261224_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      },
+      "afternoon_dive_nextday_20261224_v1": {
+       "entered": false,
+       "missing_reason": "BZ硬閘門未通過,正式與影子皆不進場"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "evaluation_rule": "每日收盤彙整附正式版(有利0.3%保本+0.8%全停利/全回補;12/21舊帳本0.5%口徑分開明示)與影子穩健版(0.3-0.8%/停損1.8%/反向翻轉,2026-12-19 13:47改)/嚴謹出場/v7.38/v7.39/v7.40/v7.42/v7.43當日與累計(2026-12-21起實測累計,12/18基準與11/20-12/18回測另列不混入)筆數/勝敗/勝率/損益及多空分組;同池重播僅差出場/各版開關(進場同強烈候選/閘門/雙心法/跳檔/張數規則扣費稅);單日不下結論、不保證勝率,累計多日(樣本筆數一併呈現)後再評估,有更好呈現使用者決定修訂;影子不影響正式提醒/正式帳本/使用者持倉;張數規則(使用者2026-12-19 13:26,2026-12-21起正式版與影子版):進場價>=100元每筆1張、進場價<100元每筆2張;損益/手續費2折最低20元(進出各收,依總金額)/當沖稅0.15%依張數計算;逐筆記錄lots(同池重播各版同張數規則,基準12/18與回測每筆1張另列不混入)",
+ "updated_at": "2026-12-24 10:13 Asia/Taipei",
+ "auto_sim_test": {
+  "version": "穩健影子0.3-0.8/停損1.8",
+  "from": "2026-12-21",
+  "until": "2027-01-19",
+  "lots_per_trade": "張數規則(使用者2026-12-19 13:26,2026-12-21起正式版與影子版):進場價>=100元每筆1張、進場價<100元每筆2張;損益/手續費2折最低20元(進出各收,依總金額)/當沖稅0.15%依張數計算;逐筆記錄lots",
+  "fee": "手續費2折最低20元進出各收",
+  "tax": "當沖稅0.15%",
+  "entry": "同正式強烈訊號+閘門+雙心法較優+跳檔價",
+  "exit": "獲利0.3-0.8%區間+停損1.8%+反向強烈翻轉+失效/尾盤",
+  "ledger": "sim-shadow-versions.json daily逐筆",
+  "daily_report": "每日收盤彙整附二版比較:正式有利0.3%保本+0.8%全出場 vs 影子0.3-0.8%停損1.8%當日/累計(12/21舊帳本0.5%口徑分開明示)",
+  "monthly_report_cron": "shadow-sim-monthly-report-20270119",
+  "monthly_report_date": "2027-01-19收盤後",
+  "formal_unchanged": "已作廢:獲利0.5%出場(2026-12-23 BH源頭修正);現行正式有利0.3%保本+0.8%全停利/全回補",
+  "monthly_report": "2027-01-19收盤後一個月報告含二版比較(正式vs影子筆數勝率損益多空逐筆)"
+ },
+ "lots_rule": "張數規則(使用者2026-12-19 13:26,2026-12-21起正式版與影子版):進場價>=100元每筆1張、進場價<100元每筆2張;損益/手續費2折最低20元(進出各收,依總金額)/當沖稅0.15%依張數計算;逐筆記錄lots",
+ "lots_rule_from": "2026-12-21",
+ "exit_combo_test_20261220": {
+  "formal_unchanged": "0.3保本+0.8全回補/全停利",
+  "best_combo": "step_lock_sym",
+  "decision": "較佳但多單與後半惡化,不套正式;四組合影子續測",
+  "from": "2026-12-21"
+ },
+ "pullback_depth_vol_test_20261220": {
+  "formal_pnl": -6675,
+  "step_lock_pnl": 4328,
+  "best": "pullback_atr_vol +4728",
+  "grid": "深度0.2-1.0%/2-8跳檔/1-3ATR,啟動0.3或0.8,逆向量比0.8-1.5",
+  "conclusion": "不套正式,影子續測"
+ },
+ "audit_20261223": {
+  "daily_empty": true,
+  "note": "daily=[]:2026-12-21至12-23影子逐筆未入帳,不可宣稱影子勝率/損益;baseline_2026-12-18_fullmarket73僅彙總無逐筆,價格/費稅不可核;auto_sim_test/evaluation_rule仍寫正式獲利0.5%為舊口徑,現行正式BC 0.3%保本+0.8%,12/21帳本實際0.5%分開明示"
+ },
+ "ledger_write_rule_20261223": "BH:正式模擬單進出場同一輪同步同池逐筆寫入daily,13:25彙整前回讀對筆數;資料缺失該筆仍入帳標missing_reason,不得整日留空只明示缺口",
+ "stoploss_analysis_20261223": {
+  "formal_pool": "12/21+12/23正式28筆15勝13敗53.6%-11297(多19筆-9451/空9筆-1846);12/18回測5筆不混算",
+  "losers": "13筆-24382,多10筆-17721,空3筆-6661;停損觸及4筆,訊號失效9筆",
+  "shadow_daily_gap": "影子daily僅12/23一筆(2317),12/21逐筆未入帳;本次以Yahoo1分K同池重播補分析,不回寫歷史影子成績",
+  "best_exit_tested": "0.3保本+0.5全出場同池-8505優於正式0.3+0.8的-11504與原帳本-11297,但仍虧損,只納影子stoploss_fix_20261223_v1",
+  "best_entry_tested": "BF硬閘門過濾13筆+186;回測限價好0.3%探索19筆+2972但選擇偏差,影子續測須記錄未成交/等待失效",
+  "formal_change": "無;正式維持使用者已定BF閘門+0.3保本+0.8全出場"
+ }
+}
