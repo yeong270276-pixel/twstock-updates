@@ -2744,14 +2744,18 @@
    "invalid_price": 89.7,
    "breakeven_price": 88.7,
    "kind": "跌破反抽不過再破頸線",
-   "status": "open",
+   "status": "closed",
    "strategy": "原強訊號",
    "key_price": 89.7,
    "exit_rule": "有利0.3%保本88.7+0.8%全回補88.2，停損90.0，13:30收盤平",
    "audit": "EC全池稽核26檔dfDisplaySignals tier2新強標，圖上強標=推播=正式模擬單同輪（11:15輪，觸發11:13，停損以觸發根entryZone計算）",
    "breakeven_armed": true,
    "breakeven_armed_at": "12:08",
-   "breakeven_note": "12:08低88.7觸有利0.3%保本，站回進場89.0出場；未觸回補88.2/停損90.0"
+   "breakeven_note": "12:08低88.7觸有利0.3%保本，站回進場89.0出場；未觸回補88.2/停損90.0",
+   "exit_time": "12:11",
+   "exit_price": 89.0,
+   "exit_reason": "有利0.3%保本88.7啟動（12:08低88.7）後站回進場價89.0出場（12:11高89.2收89.1，未觸回補88.2/停損90.0）",
+   "pnl": -368
   },
   {
    "id": "2026-12-30-2344-0931",
