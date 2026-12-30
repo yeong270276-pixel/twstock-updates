@@ -2690,7 +2690,7 @@
    "invalid_price": 61.0,
    "breakeven_price": 61.6,
    "kind": "突破回測守住再過頸線",
-   "status": "open",
+   "status": "closed",
    "strategy": "原強訊號",
    "key_price": 61.0,
    "vol_ratio": 6.18,
@@ -2700,7 +2700,11 @@
    "deviation_pct": 1.73,
    "day_high": 61.4,
    "exit_rule": "有利0.3%保本61.6+0.8%全停利61.8，停損60.8，13:30收盤平",
-   "audit": "EC全池稽核26檔dfDisplaySignals tier2新強標，圖上強標=推播=正式模擬單同輪（10:45輪，觸發10:40）"
+   "audit": "EC全池稽核26檔dfDisplaySignals tier2新強標，圖上強標=推播=正式模擬單同輪（10:45輪，觸發10:40）",
+   "exit_time": "11:54",
+   "exit_price": 60.8,
+   "exit_reason": "結構停損60.8觸及（11:54低60.8，未觸保本61.6/停利61.8）",
+   "pnl": -1452
   },
   {
    "id": "2026-12-30-4938-1112",
