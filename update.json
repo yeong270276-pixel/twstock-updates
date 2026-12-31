@@ -1,1 +1,8 @@
-{"versionCode": 225, "versionName": "8.67", "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk", "apkSize": 307710, "apkMd5": "ae293f52df0c7b5069fdc86656e11ce4", "notes": "v8.67 EX明細--力道改綠色賣+賣沒數量修（2026-12-31使用者定）：平盤/未知不再灰色--一律綠色賣，成交>=委賣一價或價漲才紅買；賣沒數量源頭時間/價格變動就建列、量未增單量取MIS tv缺值--、舊量覆寫重複列，修正累計量倒退忽略、只在量增加（單量=量差）或單量>0建列、每列必有數量、去重、舊無量列不顯示。規則彙整第66項，記事102項。網頁只累積。兩支手機各自查更新。未真機驗證。"}
+{
+ "versionCode": 226,
+ "versionName": "8.68",
+ "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk",
+ "apkSize": 307710,
+ "apkMd5": "29cc0e48ff93ef23382a7145c1cd8387",
+ "notes": "v8.68 EY多空標位置品質收緊（2026-12-31使用者截圖空標位置不好）：一般標乖離均價<=1.5%（帶量新段<=2%）、距key<=1.25%、順向<5%，強標乖離<=2%，DI一般標乖離<=1%，完成確認放寬作廢，多空對稱。回歸12/30顯示36->31強標11不變、12/31顯示27->21強標2不變。網頁只累積，未真機驗證。"
+}
