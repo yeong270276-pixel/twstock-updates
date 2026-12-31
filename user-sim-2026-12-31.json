@@ -32,6 +32,37 @@
       "tax": 945,
       "net_pnl": -1305,
       "net_pnl_pct": -0.21
+    },
+    {
+      "id": "2026-12-31-3037-1050-user",
+      "code": "3037",
+      "name": "欣興",
+      "direction": "空",
+      "entry_price": 635,
+      "lots": 1,
+      "entry_time": "2026-12-31 10:50",
+      "stop_price": 639,
+      "cover_price": 625,
+      "target_price": 625,
+      "breakeven_trigger": 628,
+      "breakeven_price": 635,
+      "invalid_price": 636,
+      "kind": "user_requested",
+      "strategy": "user_requested",
+      "note": "使用者2026-12-31 10:50指定635模擬空單1張，ED獨立彙整，不計正式/影子筆數勝敗勝率損益與最佳規則比較；3037進場635元在50-600價格池外，非正式強標可下單，僅使用者指定模擬單",
+      "active": false,
+      "status": "closed",
+      "exit_rule": "ET高價分級：進場>=500元有利1.0%達628啟動保本635、1.6%全回補625；硬停損639（進場前盤中高636外、停損距0.63%符合ET 0.5-1.2%、金額4,000元<=上限max(2,000,進場金額1.2%=7,620)），失效636依EK量能確認，13:30收盤平；扣手續費2折+當沖稅0.15%",
+      "breakeven_armed": false,
+      "quote_source": "cnyes 1分K：10:49收635高636、10:50開634高637低634收637量206張，進場價635依使用者指定；進場前日高636、日低600",
+      "exit_price": 639,
+      "exit_time": "2026-12-31 10:52",
+      "exit_reason": "硬停損639觸及立即出場（10:50高637、10:51高638、10:52高639收637，未達保本觸發628/回補625）",
+      "gross_pnl": -4000,
+      "fees": 363,
+      "tax": 953,
+      "net_pnl": -5316,
+      "net_pnl_pct": -0.84
     }
   ]
 }
