@@ -1,8 +1,8 @@
 {
- "versionCode": 227,
- "versionName": "8.69",
+ "versionCode": 228,
+ "versionName": "8.70",
  "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock.apk",
  "apkSize": 311806,
- "apkMd5": "8d2dd2a690dc7963c09daa4ae3e6f2be",
- "notes": "v8.69 EZ強標與模擬單同源（2408/2049/3704截圖▼空但正式模擬單無此筆）：監控Yahoo+鉅亨判定皆一般標未過閘門不入帳正確，手機▼空源頭MIS覆寫既有根OHLCV誤升強標；修正MIS只補缺分鐘不覆寫既有根，圖上強標=推播=模擬單同源，多空對稱，不回溯補帳。網頁只累積，未真機驗證。"
+ "apkMd5": "14d9235437393897310e1ce6692b0e2f",
+ "notes": "v8.70 FA原資料清除與mergeLive同源（3704裝v8.69仍▼空）：v8.69只修mergedCandles，mergeLive仍覆寫既有根且污染MIS累積原資料已持久化未清。修正MIS只補尾端新分鐘、歷史根不覆寫、首次升版整批作廢舊misTrend原資料由Yahoo+鉅亨重建，多空對稱。網頁只累積，未真機驗證。"
 }
