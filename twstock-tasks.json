@@ -587,6 +587,12 @@
    "desc": "2408南亞科2026-12-31截圖▼空但正式模擬單無此筆（v8.69）：監控Yahoo+鉅亨判定只有偏空/DI一般標未過閘門不入帳正確，手機▼空源頭MIS覆寫既有根OHLCV使DI停損距灌過0.5%。修正MIS只補缺分鐘不覆寫既有根，圖上強標=推播=模擬單同源，多空對稱，2408不回溯補帳。規則彙整第68項，網頁只累積，未真機驗證。",
    "date": "2026-12-31",
    "status": "待執行"
+  },
+  {
+   "title": "FA原資料清除與mergeLive同源",
+   "desc": "3704合勤控裝v8.69仍▼空（v8.70）：v8.69只修mergedCandles，recordMisTrend仍呼叫trendView.mergeLive以MIS覆寫Yahoo/鉅亨既有根h/l/c/v，且污染MIS累積原資料已持久化未清除。修正mergeLive/mergedCandles同標準MIS只補尾端新分鐘、歷史根不覆寫、內部缺口不以MIS判定、updateLive只更新形成中當根；首次升v8.70整批作廢舊misTrendData/Date原資料由Yahoo+鉅亨重建，schema防重複清除。多空對稱，規則彙整第69項，網頁只累積，未真機驗證。",
+   "date": "2026-12-31",
+   "status": "待執行"
   }
  ]
 }
