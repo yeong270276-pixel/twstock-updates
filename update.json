@@ -1,8 +1,1 @@
-{
- "versionCode": 231,
- "versionName": "8.73",
- "apkUrl": "https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock-v873.apk",
- "apkSize": 311806,
- "apkMd5": "cf4f4c9b93b03630dd2e03f75b31375c",
- "notes": "v8.73 FD多空判定位置與生命週期（8050/6416/6182/3037四圖）：一般標失效隱藏、強標急拉急殺末端降級、一般標13:00後不新標，多空對稱。網頁只累積，未真機驗證。"
-}
+{"apkMd5":"c4c317a37bdce91f91931053377c2e4e","apkSize":315902,"apkUrl":"https://raw.githubusercontent.com/yeong270276-pixel/twstock-updates/main/twstock-v874.apk","notes":"v8.74 FF正式出場修訂（2027-01-04開盤起新進場、不回溯）：進場<500元有利0.5%保本+達0.8%移動停利（極值回檔0.5%出場、保本下限），>=500元保留ET 1.0%保本+1.6%全停利/全回補，DI量增續抱不變；FG進場優化影子兩版、FH常態授權入規則彙整，正式進場/標示閘門不改。網頁只累積，未真機驗證。","versionCode":232,"versionName":"8.74"}
